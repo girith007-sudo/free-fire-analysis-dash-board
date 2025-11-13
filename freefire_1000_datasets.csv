@@ -1,0 +1,1001 @@
+player_id,player_region,player_level,match_id,match_date,match_mode,placement,kills,assists,damage_dealt,survival_time,items_used,distance_traveled,weapon_preference
+33,North America,91,M324,2023-01-01,Classic Casual,27,7,4,620,1013,9,1772,SMG
+51,North America,20,M507,2023-01-01,Classic Casual,17,15,0,1470,1176,0,2202,Assault Rifle
+91,Middle East,35,M902,2023-01-03,Classic Ranked,14,1,0,138,1225,36,1775,Assault Rifle
+95,Asia,62,M942,2023-01-03,Classic Ranked,34,6,0,791,1318,8,1834,Assault Rifle
+49,Brazil,41,M487,2023-01-04,Classic Ranked,21,2,0,113,1109,17,1869,Assault Rifle
+76,Brazil,53,M754,2023-01-04,Classic Casual,11,15,8,1405,1234,16,1698,Assault Rifle
+54,Europe,77,M537,2023-01-05,Classic Casual,42,0,0,50,1156,17,1758,SMG
+8,Middle East,98,M073,2023-01-05,Classic Casual,43,2,0,233,997,18,1757,LMG
+49,Brazil,41,M484,2023-01-06,Classic Ranked,18,15,2,1506,1308,2,2190,LMG
+72,Europe,17,M719,2023-01-07,Classic Ranked,41,3,0,427,1213,10,2065,Assault Rifle
+99,Brazil,34,M989,2023-01-07,Classic Ranked,27,3,1,205,1132,9,1588,Assault Rifle
+42,Asia,56,M420,2023-01-08,Classic Ranked,21,0,0,107,1306,13,1745,Shotgun
+52,North America,95,M516,2023-01-10,Clash Squad,17,1,0,50,1127,24,1603,Assault Rifle
+30,North America,60,M293,2023-01-10,Classic Casual,43,4,0,653,1121,30,1555,Shotgun
+60,Brazil,86,M594,2023-01-11,Classic Ranked,14,10,6,820,1315,18,2252,Assault Rifle
+80,North America,83,M791,2023-01-11,Classic Ranked,18,5,1,623,1267,27,2002,SMG
+92,Asia,54,M919,2023-01-11,Classic Ranked,32,13,1,1470,931,18,1599,Assault Rifle
+83,Europe,54,M830,2023-01-12,Clash Squad,9,13,8,1165,1240,5,1949,SMG
+15,North America,26,M146,2023-01-12,Classic Casual,39,8,3,822,1018,23,1708,SMG
+52,North America,95,M520,2023-01-13,Classic Ranked,34,12,4,1188,1268,23,1978,SMG
+59,North America,63,M584,2023-01-15,Classic Casual,48,0,0,50,1160,6,1724,SMG
+88,Asia,41,M876,2023-01-16,Classic Casual,7,15,2,1531,1249,23,1937,SMG
+1,North America,61,M007,2023-01-17,Classic Casual,24,9,1,777,1206,14,1608,Assault Rifle
+68,Brazil,88,M680,2023-01-18,Classic Ranked,30,9,1,924,959,7,1480,SMG
+3,Middle East,43,M026,2023-01-18,Classic Casual,20,15,3,1604,1100,28,1469,Assault Rifle
+5,Europe,51,M047,2023-01-20,Clash Squad,22,7,3,898,1107,21,1273,Assault Rifle
+13,Europe,75,M123,2023-01-23,Classic Ranked,32,10,1,813,981,16,1790,Assault Rifle
+60,Brazil,86,M598,2023-01-23,Classic Ranked,47,2,1,118,925,26,1217,LMG
+82,Asia,69,M816,2023-01-25,Classic Ranked,31,3,1,658,1277,11,2248,Assault Rifle
+65,Brazil,14,M650,2023-01-25,Classic Casual,37,1,0,262,944,15,1657,LMG
+46,Asia,39,M453,2023-01-25,Classic Ranked,42,2,0,196,1176,18,2054,SMG
+78,North America,52,M771,2023-01-27,Classic Casual,11,11,2,1077,1273,27,2048,Assault Rifle
+43,North America,44,M429,2023-01-28,Classic Casual,5,15,3,1526,1266,19,2390,SMG
+45,Brazil,90,M445,2023-01-28,Classic Ranked,2,1,0,149,1315,27,2133,Assault Rifle
+76,Brazil,53,M757,2023-01-29,Classic Ranked,14,15,2,1467,1278,14,2039,Assault Rifle
+79,North America,90,M789,2023-01-29,Classic Casual,41,4,2,529,1150,26,1979,Assault Rifle
+23,North America,98,M221,2023-01-29,Classic Casual,1,6,3,550,1318,5,1983,Shotgun
+89,North America,86,M887,2023-01-29,Classic Ranked,21,15,9,1379,1160,12,1426,SMG
+68,Brazil,88,M674,2023-02-01,Classic Casual,17,15,0,1524,1228,28,1882,Assault Rifle
+46,Asia,39,M460,2023-02-03,Classic Casual,29,1,0,144,1285,38,2309,LMG
+34,Asia,58,M331,2023-02-03,Classic Casual,38,1,0,50,939,19,1559,SMG
+77,Asia,56,M766,2023-02-03,Classic Ranked,36,3,0,464,1039,23,1525,Assault Rifle
+15,North America,26,M149,2023-02-04,Classic Casual,32,4,1,435,1187,12,1845,Sniper Rifle
+5,Europe,51,M045,2023-02-05,Clash Squad,36,4,0,175,881,8,1082,Shotgun
+18,Europe,51,M174,2023-02-06,Classic Ranked,45,0,0,50,960,8,1326,Shotgun
+97,Europe,48,M963,2023-02-06,Clash Squad,26,8,5,947,1316,28,2002,Assault Rifle
+96,Middle East,78,M959,2023-02-07,Classic Ranked,24,0,0,50,1233,26,1676,Assault Rifle
+24,Asia,83,M232,2023-02-08,Classic Ranked,35,8,3,964,1097,12,1912,Shotgun
+88,Asia,41,M871,2023-02-08,Classic Ranked,31,12,7,1282,1123,4,1789,Assault Rifle
+98,Brazil,37,M975,2023-02-09,Classic Ranked,1,6,0,586,1311,33,2019,SMG
+96,Middle East,78,M955,2023-02-09,Classic Ranked,28,4,1,743,1052,28,1677,SMG
+77,Asia,56,M764,2023-02-10,Classic Casual,33,7,4,766,1056,17,1700,LMG
+28,Brazil,70,M278,2023-02-10,Classic Ranked,19,15,6,1408,1280,22,2097,Assault Rifle
+77,Asia,56,M763,2023-02-11,Classic Casual,1,10,3,991,1313,16,1877,SMG
+82,Asia,69,M815,2023-02-11,Classic Ranked,9,15,2,1445,1302,30,2112,SMG
+39,Asia,25,M381,2023-02-12,Classic Ranked,45,1,0,50,1302,27,1903,Shotgun
+84,Europe,33,M839,2023-02-16,Clash Squad,29,11,1,1053,1222,28,1608,Sniper Rifle
+8,Middle East,98,M078,2023-02-16,Classic Ranked,14,12,1,1198,1312,22,2088,Assault Rifle
+59,North America,63,M585,2023-02-16,Classic Ranked,1,14,5,1234,1307,18,1833,Assault Rifle
+26,Middle East,40,M259,2023-02-16,Classic Ranked,15,15,1,1342,1147,31,1712,Pistol
+41,North America,44,M409,2023-02-16,Classic Ranked,30,6,3,751,994,20,1715,Assault Rifle
+42,Asia,56,M416,2023-02-17,Classic Ranked,31,14,3,1178,1306,33,1941,SMG
+6,Brazil,59,M057,2023-02-20,Classic Ranked,16,15,5,1461,1152,28,1950,Assault Rifle
+33,North America,91,M325,2023-02-20,Classic Casual,21,11,6,1048,1250,9,1927,SMG
+62,North America,69,M619,2023-02-20,Classic Ranked,8,15,8,1401,1223,4,1955,Sniper Rifle
+38,Europe,85,M378,2023-02-22,Classic Ranked,34,9,0,885,1091,11,1540,Shotgun
+94,Middle East,62,M932,2023-02-23,Classic Ranked,39,8,1,931,1003,24,1470,SMG
+80,North America,83,M797,2023-02-24,Clash Squad,4,4,2,416,1301,7,2001,Pistol
+70,North America,30,M696,2023-02-24,Classic Ranked,41,6,2,368,853,22,1277,Assault Rifle
+70,North America,30,M691,2023-02-24,Classic Casual,14,9,1,1086,1227,14,1906,Sniper Rifle
+43,North America,44,M425,2023-02-25,Classic Casual,12,15,9,1403,1275,31,1806,SMG
+25,Asia,21,M250,2023-02-27,Classic Ranked,40,0,0,50,1239,15,2091,Assault Rifle
+75,Europe,78,M745,2023-02-28,Clash Squad,7,4,0,250,1306,37,2346,SMG
+82,Asia,69,M813,2023-03-02,Classic Ranked,21,15,0,1507,1176,9,2225,Sniper Rifle
+40,Brazil,53,M393,2023-03-02,Classic Ranked,3,15,1,1617,1317,7,2018,Assault Rifle
+92,Asia,54,M915,2023-03-02,Classic Casual,9,11,1,912,1209,30,1575,Sniper Rifle
+94,Middle East,62,M940,2023-03-03,Classic Ranked,29,0,0,175,1268,19,1842,Sniper Rifle
+18,Europe,51,M179,2023-03-03,Classic Ranked,12,15,1,1644,1240,35,1631,Sniper Rifle
+31,Middle East,24,M305,2023-03-04,Classic Ranked,46,1,0,74,893,0,1238,Sniper Rifle
+66,North America,12,M654,2023-03-04,Clash Squad,20,0,0,50,1195,28,1702,Assault Rifle
+46,Asia,39,M454,2023-03-08,Clash Squad,1,13,7,1267,1313,34,1873,Shotgun
+81,Europe,47,M802,2023-03-10,Classic Casual,45,2,0,70,1050,24,1349,SMG
+60,Brazil,86,M593,2023-03-10,Classic Ranked,20,0,0,53,1178,2,1607,Sniper Rifle
+38,Europe,85,M376,2023-03-10,Classic Ranked,30,6,3,671,1186,26,1868,Sniper Rifle
+81,Europe,47,M809,2023-03-14,Clash Squad,46,2,1,211,956,0,1362,Shotgun
+49,Brazil,41,M486,2023-03-16,Classic Ranked,14,14,7,1371,1214,9,1963,Assault Rifle
+36,Europe,54,M351,2023-03-16,Clash Squad,12,3,1,317,1181,25,2212,Shotgun
+76,Brazil,53,M760,2023-03-16,Classic Ranked,1,12,7,962,1311,17,2316,SMG
+64,Brazil,48,M639,2023-03-16,Clash Squad,48,0,0,50,1070,12,1688,Shotgun
+19,Asia,47,M188,2023-03-17,Classic Ranked,12,4,1,308,1236,31,2251,SMG
+54,Europe,77,M539,2023-03-19,Clash Squad,28,13,0,1283,1238,17,2183,Sniper Rifle
+43,North America,44,M430,2023-03-19,Classic Ranked,12,15,0,1701,1298,32,2103,Sniper Rifle
+26,Middle East,40,M255,2023-03-21,Classic Ranked,24,0,0,50,1243,27,1768,Assault Rifle
+37,Middle East,94,M368,2023-03-22,Classic Ranked,28,11,3,716,1013,2,1567,Assault Rifle
+100,Asia,66,M999,2023-03-23,Clash Squad,22,13,2,1380,1205,29,1738,Pistol
+73,Europe,34,M726,2023-03-23,Classic Ranked,33,4,0,76,1231,7,2089,SMG
+33,North America,91,M322,2023-03-24,Classic Casual,25,14,0,1250,1114,10,1648,Shotgun
+45,Brazil,90,M448,2023-03-27,Classic Ranked,25,2,0,278,1180,10,1975,Pistol
+70,North America,30,M695,2023-03-28,Classic Casual,4,15,2,1500,1305,23,1820,SMG
+55,Middle East,66,M544,2023-03-30,Classic Casual,23,5,0,124,1105,27,1634,Shotgun
+51,North America,20,M508,2023-03-31,Classic Casual,11,15,0,1343,1259,27,2079,Shotgun
+28,Brazil,70,M273,2023-03-31,Clash Squad,1,9,1,788,1311,36,2194,Assault Rifle
+16,Brazil,15,M152,2023-03-31,Classic Ranked,1,6,4,646,1318,29,2392,Sniper Rifle
+23,North America,98,M230,2023-04-01,Classic Casual,37,6,1,597,1258,24,2114,SMG
+98,Brazil,37,M978,2023-04-02,Classic Casual,4,15,5,1450,1267,1,1627,Assault Rifle
+40,Brazil,53,M391,2023-04-03,Classic Casual,35,7,3,649,1224,22,2159,Assault Rifle
+12,Middle East,98,M112,2023-04-04,Classic Ranked,15,15,4,1458,1180,9,1693,Assault Rifle
+59,North America,63,M589,2023-04-05,Classic Casual,4,15,3,1214,1296,12,1975,Assault Rifle
+39,Asia,25,M385,2023-04-05,Classic Ranked,13,8,3,822,1171,28,1347,Assault Rifle
+34,Asia,58,M332,2023-04-05,Classic Casual,33,2,0,202,1310,24,1914,SMG
+71,Asia,86,M708,2023-04-06,Classic Ranked,1,12,4,1328,1312,0,2004,Assault Rifle
+18,Europe,51,M172,2023-04-06,Classic Ranked,46,2,0,50,1291,27,2132,SMG
+80,North America,83,M796,2023-04-08,Classic Casual,21,5,0,446,1260,7,1926,Pistol
+36,Europe,54,M357,2023-04-08,Classic Ranked,14,15,9,1562,1306,15,1879,Assault Rifle
+2,Europe,33,M012,2023-04-09,Classic Ranked,47,1,0,403,1218,33,1935,SMG
+83,Europe,54,M821,2023-04-12,Classic Ranked,35,9,3,1030,1203,17,1881,Shotgun
+36,Europe,54,M353,2023-04-13,Clash Squad,18,15,5,1471,1180,29,1002,Assault Rifle
+56,Asia,50,M559,2023-04-14,Classic Ranked,16,15,0,1154,1148,17,2132,Assault Rifle
+31,Middle East,24,M309,2023-04-15,Classic Casual,29,7,0,711,1048,10,1608,Assault Rifle
+42,Asia,56,M414,2023-04-17,Classic Ranked,30,5,2,361,1021,30,1875,SMG
+82,Asia,69,M819,2023-04-18,Classic Casual,43,1,0,50,973,10,1263,Sniper Rifle
+21,Brazil,55,M203,2023-04-19,Classic Casual,15,15,3,1433,1185,27,1561,LMG
+46,Asia,39,M456,2023-04-19,Classic Ranked,11,15,7,1409,1271,10,1934,Assault Rifle
+46,Asia,39,M457,2023-04-21,Classic Casual,40,4,0,348,1005,13,1673,Assault Rifle
+39,Asia,25,M382,2023-04-21,Clash Squad,17,1,0,155,1184,13,1923,Sniper Rifle
+46,Asia,39,M459,2023-04-21,Clash Squad,23,6,0,746,1136,32,1419,Assault Rifle
+51,North America,20,M504,2023-04-23,Classic Casual,7,4,2,215,1297,11,1834,Sniper Rifle
+69,North America,26,M687,2023-04-24,Classic Ranked,23,1,0,351,1315,28,2225,Assault Rifle
+16,Brazil,15,M158,2023-04-25,Classic Casual,16,5,2,500,1133,20,1813,Assault Rifle
+98,Brazil,37,M972,2023-04-25,Classic Ranked,6,8,2,1005,1260,21,1943,Sniper Rifle
+64,Brazil,48,M634,2023-04-27,Classic Ranked,42,2,0,408,1019,10,1522,Shotgun
+10,Europe,78,M091,2023-04-27,Classic Casual,47,1,0,50,822,11,1532,Assault Rifle
+49,Brazil,41,M489,2023-04-28,Classic Ranked,13,15,0,1586,1221,33,1637,Assault Rifle
+34,Asia,58,M337,2023-04-28,Clash Squad,37,6,4,775,1021,4,1542,Assault Rifle
+9,Middle East,61,M087,2023-04-30,Classic Ranked,40,5,2,384,1079,1,1580,SMG
+45,Brazil,90,M449,2023-05-06,Classic Ranked,5,1,0,50,1286,0,2323,SMG
+38,Europe,85,M380,2023-05-06,Classic Ranked,12,15,2,1642,1277,13,2352,Assault Rifle
+62,North America,69,M615,2023-05-07,Clash Squad,2,7,0,649,1298,5,2038,Assault Rifle
+3,Middle East,43,M025,2023-05-08,Classic Casual,24,7,4,520,1107,21,2233,SMG
+77,Asia,56,M762,2023-05-08,Clash Squad,1,11,2,974,1319,33,1824,Shotgun
+75,Europe,78,M746,2023-05-08,Classic Ranked,47,1,0,177,879,1,1345,LMG
+59,North America,63,M588,2023-05-10,Clash Squad,12,12,1,1136,1185,14,1807,Assault Rifle
+79,North America,90,M784,2023-05-10,Classic Casual,6,15,6,1436,1253,18,1821,Assault Rifle
+87,Asia,17,M864,2023-05-11,Classic Ranked,38,4,1,210,1117,19,1584,SMG
+82,Asia,69,M818,2023-05-11,Clash Squad,13,9,1,859,1302,36,2124,Assault Rifle
+55,Middle East,66,M541,2023-05-12,Clash Squad,11,15,8,1237,1255,33,1764,Assault Rifle
+37,Middle East,94,M369,2023-05-13,Clash Squad,33,2,0,174,976,7,1761,Shotgun
+99,Brazil,34,M990,2023-05-13,Classic Casual,9,1,0,107,1315,34,1702,Sniper Rifle
+25,Asia,21,M249,2023-05-14,Classic Ranked,1,14,4,1380,1319,16,2209,SMG
+85,Asia,54,M849,2023-05-17,Classic Ranked,19,11,7,928,1284,14,2395,SMG
+38,Europe,85,M372,2023-05-18,Classic Ranked,23,6,2,576,1254,19,1614,Sniper Rifle
+52,North America,95,M511,2023-05-19,Clash Squad,23,3,1,222,1121,7,1568,SMG
+51,North America,20,M505,2023-05-20,Classic Casual,49,0,0,208,1028,22,1627,Assault Rifle
+61,Brazil,95,M605,2023-05-21,Clash Squad,39,3,0,391,1249,23,1696,Sniper Rifle
+56,Asia,50,M552,2023-05-23,Classic Casual,7,2,1,102,1233,29,1841,SMG
+20,North America,35,M194,2023-05-24,Clash Squad,13,8,3,705,1319,38,1941,SMG
+56,Asia,50,M555,2023-05-25,Classic Ranked,42,1,0,50,1269,0,2028,Assault Rifle
+46,Asia,39,M452,2023-05-25,Classic Ranked,32,3,1,391,959,10,1645,Assault Rifle
+91,Middle East,35,M905,2023-05-26,Classic Casual,16,7,1,584,1213,32,1943,Sniper Rifle
+31,Middle East,24,M301,2023-05-26,Classic Ranked,32,8,1,726,983,27,1527,Sniper Rifle
+73,Europe,34,M723,2023-05-27,Classic Casual,18,15,5,1646,1231,19,1702,Sniper Rifle
+67,Brazil,78,M663,2023-05-28,Classic Ranked,49,0,0,75,841,6,1262,Shotgun
+79,North America,90,M790,2023-05-29,Classic Casual,23,15,5,1245,1091,15,1409,Sniper Rifle
+6,Brazil,59,M059,2023-05-30,Clash Squad,23,8,5,780,1121,8,1698,SMG
+73,Europe,34,M722,2023-05-31,Clash Squad,12,11,1,1011,1227,8,1496,Assault Rifle
+81,Europe,47,M808,2023-06-03,Classic Casual,44,1,0,325,976,18,1229,SMG
+34,Asia,58,M333,2023-06-03,Classic Casual,26,0,0,285,1039,25,910,SMG
+11,North America,59,M106,2023-06-03,Classic Casual,41,3,1,474,857,21,1007,LMG
+4,Europe,72,M033,2023-06-04,Classic Ranked,37,7,3,603,1027,17,1276,SMG
+66,North America,12,M658,2023-06-05,Classic Ranked,34,11,5,1041,1018,24,1465,Assault Rifle
+57,North America,69,M569,2023-06-06,Classic Casual,43,2,1,77,1079,16,1605,Sniper Rifle
+1,North America,61,M008,2023-06-07,Classic Ranked,4,15,3,1329,1294,12,1769,SMG
+14,Brazil,39,M137,2023-06-09,Classic Casual,25,11,4,1226,1171,1,1804,Assault Rifle
+95,Asia,62,M943,2023-06-09,Clash Squad,9,15,2,1662,1210,21,1392,Assault Rifle
+70,North America,30,M694,2023-06-11,Classic Casual,30,0,0,115,1080,10,1347,SMG
+72,Europe,17,M712,2023-06-14,Classic Casual,18,15,4,1808,1257,4,2118,Shotgun
+37,Middle East,94,M363,2023-06-15,Clash Squad,48,0,0,98,831,23,1371,SMG
+23,North America,98,M229,2023-06-16,Classic Ranked,10,9,2,872,1192,32,1771,Assault Rifle
+78,North America,52,M774,2023-06-17,Classic Casual,12,9,3,959,1240,6,1998,Assault Rifle
+96,Middle East,78,M953,2023-06-19,Clash Squad,11,15,9,1417,1202,1,1639,Shotgun
+22,Europe,64,M217,2023-06-19,Classic Ranked,22,1,0,50,1226,15,1662,Assault Rifle
+82,Asia,69,M820,2023-06-21,Classic Casual,20,12,0,1364,1268,4,1764,SMG
+52,North America,95,M518,2023-06-21,Clash Squad,12,14,3,1352,1195,11,1862,Assault Rifle
+24,Asia,83,M233,2023-06-22,Classic Casual,5,13,4,1593,1295,37,1803,Shotgun
+26,Middle East,40,M253,2023-06-22,Classic Ranked,20,2,1,305,1243,26,1385,Assault Rifle
+50,North America,60,M498,2023-06-22,Classic Casual,15,15,9,1555,1294,32,2007,Assault Rifle
+66,North America,12,M652,2023-06-26,Classic Casual,15,15,0,1663,1276,5,2126,Assault Rifle
+31,Middle East,24,M303,2023-06-26,Clash Squad,12,15,7,1354,1304,28,2049,Assault Rifle
+19,Asia,47,M185,2023-06-26,Classic Casual,18,15,10,1516,1146,20,2001,Assault Rifle
+2,Europe,33,M017,2023-06-30,Classic Ranked,28,8,4,978,975,7,1370,Sniper Rifle
+72,Europe,17,M713,2023-07-01,Classic Casual,32,12,7,1078,1093,12,1559,Assault Rifle
+87,Asia,17,M868,2023-07-02,Classic Ranked,9,15,8,1345,1263,35,2007,SMG
+38,Europe,85,M373,2023-07-03,Clash Squad,15,15,5,1451,1312,29,1637,SMG
+80,North America,83,M793,2023-07-06,Classic Casual,49,0,0,143,760,3,1463,SMG
+92,Asia,54,M914,2023-07-06,Classic Casual,15,15,10,1630,1174,14,1501,Pistol
+87,Asia,17,M863,2023-07-07,Clash Squad,14,7,4,856,1239,19,1836,Assault Rifle
+25,Asia,21,M244,2023-07-09,Clash Squad,14,15,4,1653,1266,7,2068,Assault Rifle
+3,Middle East,43,M021,2023-07-10,Classic Ranked,36,1,0,50,1033,0,1318,Assault Rifle
+99,Brazil,34,M986,2023-07-10,Classic Casual,41,4,0,50,871,5,1495,Sniper Rifle
+17,North America,23,M168,2023-07-11,Classic Ranked,14,14,2,1496,1211,13,2085,Sniper Rifle
+69,North America,26,M684,2023-07-13,Classic Ranked,41,3,0,180,805,20,918,Shotgun
+50,North America,60,M494,2023-07-13,Classic Ranked,5,15,8,1351,1299,30,1945,Pistol
+58,Brazil,62,M575,2023-07-15,Classic Ranked,29,5,2,332,1319,3,1858,SMG
+57,North America,69,M561,2023-07-17,Classic Casual,1,6,1,1005,1313,13,1844,Pistol
+81,Europe,47,M807,2023-07-20,Classic Casual,17,5,1,551,1299,12,2104,SMG
+64,Brazil,48,M632,2023-07-21,Classic Casual,7,11,2,1148,1238,19,1587,Assault Rifle
+26,Middle East,40,M257,2023-07-22,Classic Casual,9,4,0,327,1258,36,1655,Assault Rifle
+38,Europe,85,M379,2023-07-24,Clash Squad,12,15,0,1549,1244,9,1779,Assault Rifle
+41,North America,44,M410,2023-08-02,Classic Casual,14,15,5,1493,1217,19,1871,Assault Rifle
+67,Brazil,78,M670,2023-08-03,Classic Casual,40,3,1,50,942,21,1670,Assault Rifle
+59,North America,63,M582,2023-08-04,Classic Casual,40,7,4,904,956,20,1327,Shotgun
+84,Europe,33,M831,2023-08-04,Classic Ranked,11,10,3,799,1244,36,1950,Sniper Rifle
+98,Brazil,37,M976,2023-08-04,Clash Squad,22,15,4,1781,1137,0,1575,SMG
+95,Asia,62,M941,2023-08-04,Classic Casual,19,10,3,996,1151,9,1862,SMG
+23,North America,98,M225,2023-08-05,Classic Ranked,37,3,0,243,972,27,1334,Shotgun
+18,Europe,51,M176,2023-08-05,Clash Squad,2,11,3,1086,1306,31,1768,SMG
+12,Middle East,98,M117,2023-08-06,Classic Ranked,4,15,9,1471,1274,36,1799,Shotgun
+61,Brazil,95,M604,2023-08-06,Classic Casual,44,2,0,129,1131,14,1787,Assault Rifle
+93,Middle East,55,M927,2023-08-06,Classic Ranked,25,15,0,1550,1130,11,1981,SMG
+31,Middle East,24,M302,2023-08-12,Clash Squad,10,15,0,1699,1242,16,1751,SMG
+97,Europe,48,M969,2023-08-12,Classic Ranked,47,1,0,101,1093,0,1585,SMG
+51,North America,20,M502,2023-08-13,Classic Casual,20,15,5,1353,1092,9,1894,SMG
+93,Middle East,55,M921,2023-08-14,Classic Casual,22,15,7,1475,1311,2,1976,Assault Rifle
+93,Middle East,55,M925,2023-08-14,Classic Ranked,9,15,5,1442,1294,3,1783,Assault Rifle
+59,North America,63,M581,2023-08-16,Classic Ranked,21,13,1,1324,1122,2,1327,SMG
+46,Asia,39,M458,2023-08-16,Classic Ranked,21,7,4,387,1294,21,2100,Assault Rifle
+49,Brazil,41,M481,2023-08-17,Clash Squad,16,14,4,1420,1246,28,1880,Assault Rifle
+46,Asia,39,M455,2023-08-21,Classic Ranked,7,15,3,1508,1229,33,1699,Sniper Rifle
+41,North America,44,M402,2023-08-21,Clash Squad,37,5,1,640,1109,23,1798,Sniper Rifle
+21,Brazil,55,M209,2023-08-23,Classic Ranked,34,8,2,705,1266,15,1914,LMG
+35,Middle East,74,M341,2023-08-24,Classic Casual,26,13,5,1477,1296,25,2080,SMG
+53,North America,74,M527,2023-08-24,Clash Squad,14,0,0,50,1143,22,1677,Assault Rifle
+76,Brazil,53,M752,2023-08-25,Classic Ranked,21,10,2,824,1151,28,1795,SMG
+42,Asia,56,M411,2023-08-27,Classic Ranked,1,12,3,1406,1317,33,1910,Assault Rifle
+48,Europe,86,M478,2023-08-31,Classic Ranked,2,15,10,1317,1309,19,2296,SMG
+64,Brazil,48,M637,2023-09-01,Classic Ranked,4,6,3,378,1296,19,2340,Assault Rifle
+90,Middle East,66,M891,2023-09-02,Classic Ranked,9,4,1,406,1304,26,2251,Assault Rifle
+4,Europe,72,M036,2023-09-03,Classic Ranked,26,4,1,489,1308,28,1950,Shotgun
+11,North America,59,M105,2023-09-04,Classic Casual,20,8,1,825,1248,4,1817,Assault Rifle
+41,North America,44,M408,2023-09-06,Clash Squad,38,0,0,50,926,12,1674,Assault Rifle
+37,Middle East,94,M362,2023-09-06,Classic Casual,25,15,0,1505,1257,21,1954,Assault Rifle
+34,Asia,58,M334,2023-09-07,Classic Casual,8,1,0,253,1318,1,2036,LMG
+85,Asia,54,M845,2023-09-07,Clash Squad,32,2,0,175,908,14,1468,Assault Rifle
+89,North America,86,M883,2023-09-08,Classic Casual,22,9,2,945,1129,32,1603,Assault Rifle
+3,Middle East,43,M022,2023-09-10,Classic Casual,15,15,8,1608,1308,22,2107,SMG
+29,North America,53,M290,2023-09-13,Classic Ranked,26,6,3,546,1253,22,2000,Assault Rifle
+14,Brazil,39,M134,2023-09-15,Classic Ranked,49,0,0,50,1310,18,1864,Assault Rifle
+94,Middle East,62,M931,2023-09-16,Classic Casual,39,5,3,738,876,24,1545,SMG
+52,North America,95,M513,2023-09-16,Classic Ranked,15,13,1,1304,1284,18,2057,Assault Rifle
+52,North America,95,M517,2023-09-18,Classic Casual,34,4,0,416,1267,12,2076,Sniper Rifle
+74,Brazil,13,M735,2023-09-18,Classic Casual,16,6,2,898,1170,1,1431,SMG
+7,Middle East,38,M070,2023-09-21,Classic Casual,18,8,1,766,1156,18,1642,Assault Rifle
+19,Asia,47,M189,2023-09-22,Classic Ranked,48,0,0,50,1136,30,1393,Shotgun
+90,Middle East,66,M896,2023-09-23,Classic Casual,29,10,5,1102,1194,19,1967,Assault Rifle
+34,Asia,58,M339,2023-09-25,Classic Ranked,10,15,1,1403,1274,11,2022,Shotgun
+78,North America,52,M776,2023-09-25,Classic Casual,6,10,3,958,1280,17,2158,LMG
+9,Middle East,61,M083,2023-09-26,Clash Squad,43,4,0,319,935,7,1524,SMG
+54,Europe,77,M534,2023-09-27,Classic Ranked,30,14,3,1297,1219,34,1889,Assault Rifle
+90,Middle East,66,M894,2023-09-29,Classic Casual,27,8,3,793,1212,28,2122,Assault Rifle
+83,Europe,54,M824,2023-10-02,Classic Casual,25,7,3,473,1037,8,1869,Shotgun
+47,Brazil,38,M470,2023-10-04,Classic Ranked,17,15,7,1460,1110,9,1833,Assault Rifle
+18,Europe,51,M175,2023-10-06,Classic Ranked,12,8,4,938,1288,5,1569,Pistol
+2,Europe,33,M014,2023-10-07,Classic Ranked,40,5,2,383,1245,32,1897,LMG
+39,Asia,25,M389,2023-10-08,Classic Casual,5,5,2,812,1311,8,2149,LMG
+66,North America,12,M653,2023-10-12,Classic Ranked,48,0,0,50,1026,29,2040,Assault Rifle
+15,North America,26,M144,2023-10-12,Classic Casual,1,14,2,1424,1316,29,1969,LMG
+68,Brazil,88,M676,2023-10-12,Classic Ranked,2,10,3,1012,1313,19,1766,Assault Rifle
+68,Brazil,88,M678,2023-10-13,Classic Ranked,45,3,0,170,798,17,985,Assault Rifle
+58,Brazil,62,M574,2023-10-16,Classic Casual,22,1,0,140,1107,15,1849,SMG
+91,Middle East,35,M906,2023-10-20,Classic Casual,11,12,4,1069,1235,9,1777,Sniper Rifle
+82,Asia,69,M811,2023-10-23,Classic Ranked,24,7,3,1096,1183,30,1788,SMG
+55,Middle East,66,M546,2023-10-23,Classic Ranked,48,1,0,120,908,23,1292,SMG
+2,Europe,33,M016,2023-10-29,Clash Squad,34,7,0,762,992,27,1359,SMG
+61,Brazil,95,M601,2023-10-29,Classic Ranked,29,13,1,1161,1106,12,1501,Assault Rifle
+43,North America,44,M423,2023-10-30,Classic Ranked,46,2,0,574,1200,2,1504,SMG
+7,Middle East,38,M062,2023-11-01,Classic Casual,8,6,0,453,1286,18,2085,Assault Rifle
+88,Asia,41,M879,2023-11-07,Classic Ranked,32,7,0,875,1234,4,2482,Assault Rifle
+70,North America,30,M699,2023-11-09,Classic Casual,44,4,1,309,928,4,1408,Assault Rifle
+64,Brazil,48,M633,2023-11-09,Clash Squad,36,10,5,639,1089,12,1569,LMG
+6,Brazil,59,M060,2023-11-10,Clash Squad,39,3,0,172,1202,7,1747,Assault Rifle
+47,Brazil,38,M467,2023-11-11,Classic Ranked,37,6,3,659,900,13,1522,Assault Rifle
+89,North America,86,M890,2023-11-14,Classic Ranked,14,3,0,214,1136,25,1656,Sniper Rifle
+97,Europe,48,M970,2023-11-14,Clash Squad,47,2,1,50,753,8,1145,SMG
+53,North America,74,M526,2023-11-14,Classic Ranked,40,4,1,274,1118,29,1188,Assault Rifle
+51,North America,20,M510,2023-11-16,Classic Ranked,24,6,0,550,1254,3,1702,SMG
+5,Europe,51,M048,2023-11-17,Classic Casual,21,12,4,1174,1123,11,1574,Assault Rifle
+53,North America,74,M521,2023-11-17,Classic Ranked,29,3,0,330,1054,4,1906,SMG
+59,North America,63,M586,2023-11-20,Classic Casual,47,1,0,223,747,16,1268,Assault Rifle
+91,Middle East,35,M904,2023-11-20,Classic Casual,18,3,0,167,1310,0,2073,Shotgun
+50,North America,60,M499,2023-11-22,Classic Casual,5,14,7,1342,1306,32,1883,Sniper Rifle
+67,Brazil,78,M668,2023-11-23,Clash Squad,27,15,2,1365,1086,12,1675,Assault Rifle
+71,Asia,86,M702,2023-11-24,Classic Casual,1,6,4,375,1314,26,1908,Pistol
+96,Middle East,78,M960,2023-11-24,Classic Ranked,21,13,1,1319,1089,2,1627,Pistol
+53,North America,74,M522,2023-11-25,Classic Casual,34,1,0,50,1121,6,1728,Sniper Rifle
+95,Asia,62,M946,2023-11-25,Classic Casual,17,13,2,1443,1245,13,1812,Assault Rifle
+72,Europe,17,M720,2023-11-26,Classic Ranked,3,15,6,1683,1303,6,2059,Assault Rifle
+83,Europe,54,M829,2023-11-26,Classic Ranked,41,0,0,50,1309,36,2004,Shotgun
+53,North America,74,M528,2023-11-30,Clash Squad,8,1,0,50,1285,13,1886,SMG
+85,Asia,54,M847,2023-12-01,Classic Casual,35,6,1,610,962,11,1436,Pistol
+14,Brazil,39,M133,2023-12-02,Clash Squad,24,5,2,412,1014,15,1335,LMG
+98,Brazil,37,M977,2023-12-02,Classic Ranked,23,15,5,1578,1151,5,1903,SMG
+42,Asia,56,M417,2023-12-03,Classic Casual,40,4,1,326,1072,20,1164,LMG
+23,North America,98,M222,2023-12-05,Classic Casual,9,4,0,418,1207,17,1738,SMG
+84,Europe,33,M832,2023-12-05,Classic Ranked,37,7,0,900,881,25,1000,Assault Rifle
+90,Middle East,66,M899,2023-12-06,Clash Squad,31,9,3,909,1179,14,1748,Assault Rifle
+12,Middle East,98,M120,2023-12-07,Classic Ranked,36,11,5,1054,1236,20,1777,Sniper Rifle
+67,Brazil,78,M664,2023-12-08,Classic Ranked,49,0,0,50,968,10,1568,SMG
+77,Asia,56,M770,2023-12-08,Classic Casual,20,9,2,929,1101,7,1796,Assault Rifle
+60,Brazil,86,M600,2023-12-12,Clash Squad,44,2,0,50,1309,36,2405,Assault Rifle
+41,North America,44,M404,2023-12-12,Classic Ranked,44,2,1,212,1051,6,1365,Assault Rifle
+65,Brazil,14,M643,2023-12-13,Classic Ranked,41,0,0,50,853,9,1532,SMG
+25,Asia,21,M243,2023-12-14,Classic Ranked,3,0,0,50,1294,10,1730,SMG
+98,Brazil,37,M971,2023-12-15,Classic Ranked,25,15,2,1460,1062,4,1689,Assault Rifle
+48,Europe,86,M474,2023-12-16,Classic Casual,33,3,1,558,1228,15,1577,Sniper Rifle
+42,Asia,56,M413,2023-12-16,Classic Ranked,2,15,8,1491,1294,2,1837,Sniper Rifle
+98,Brazil,37,M979,2023-12-19,Clash Squad,11,1,0,50,1213,11,1603,LMG
+100,Asia,66,M1000,2023-12-22,Clash Squad,23,5,1,596,1250,3,1899,Pistol
+99,Brazil,34,M985,2023-12-22,Clash Squad,49,0,0,50,987,3,1383,Assault Rifle
+62,North America,69,M612,2023-12-22,Clash Squad,25,10,4,905,1102,15,1970,Assault Rifle
+13,Europe,75,M122,2023-12-23,Clash Squad,38,0,0,238,972,9,1684,SMG
+27,Middle East,26,M267,2023-12-24,Classic Casual,12,15,7,1679,1228,24,1664,SMG
+39,Asia,25,M387,2023-12-26,Classic Casual,24,11,6,982,1048,20,1783,Assault Rifle
+100,Asia,66,M998,2023-12-29,Classic Casual,43,1,0,174,763,20,996,SMG
+44,Brazil,78,M440,2023-12-29,Classic Ranked,42,3,0,225,1077,6,1410,Assault Rifle
+61,Brazil,95,M602,2023-12-29,Classic Casual,38,8,4,715,925,23,1453,SMG
+99,Brazil,34,M983,2023-12-29,Classic Ranked,46,1,0,143,1269,17,1826,Shotgun
+87,Asia,17,M870,2023-12-30,Clash Squad,39,6,0,474,1187,7,1809,Assault Rifle
+44,Brazil,78,M431,2023-12-31,Clash Squad,22,13,2,1353,1252,15,1705,Assault Rifle
+81,Europe,47,M805,2023-12-31,Classic Casual,31,4,2,345,1159,23,1851,Assault Rifle
+9,Middle East,61,M084,2024-01-05,Clash Squad,42,1,0,61,891,1,1605,Assault Rifle
+63,Europe,24,M628,2024-01-06,Classic Ranked,47,1,0,50,806,14,1093,SMG
+86,Asia,73,M856,2024-01-07,Classic Ranked,14,1,0,152,1184,7,1903,Assault Rifle
+27,Middle East,26,M270,2024-01-08,Classic Ranked,33,12,0,1293,1142,15,1780,SMG
+84,Europe,33,M834,2024-01-09,Classic Ranked,27,5,0,548,1033,6,1570,Pistol
+30,North America,60,M299,2024-01-09,Classic Ranked,42,5,3,805,1207,17,1936,Shotgun
+91,Middle East,35,M903,2024-01-11,Clash Squad,31,3,0,583,933,3,1575,SMG
+53,North America,74,M529,2024-01-11,Classic Casual,15,12,4,1267,1129,23,1420,Assault Rifle
+90,Middle East,66,M895,2024-01-12,Classic Ranked,14,3,0,297,1199,17,1824,SMG
+14,Brazil,39,M140,2024-01-15,Clash Squad,2,14,8,1173,1309,29,1893,SMG
+32,North America,60,M311,2024-01-20,Classic Ranked,41,2,0,195,1306,27,2046,SMG
+64,Brazil,48,M640,2024-01-21,Clash Squad,14,15,5,1374,1248,3,1675,Sniper Rifle
+25,Asia,21,M242,2024-01-22,Classic Casual,17,15,9,1442,1253,2,1775,Assault Rifle
+90,Middle East,66,M900,2024-01-24,Classic Casual,33,1,0,50,1141,30,1657,Shotgun
+35,Middle East,74,M342,2024-01-24,Classic Ranked,46,1,0,331,962,10,1632,SMG
+29,North America,53,M288,2024-01-25,Clash Squad,25,8,5,1175,1077,4,1591,Shotgun
+57,North America,69,M563,2024-01-26,Classic Ranked,26,15,4,1665,1256,24,1854,Assault Rifle
+85,Asia,54,M846,2024-01-26,Classic Ranked,43,4,0,269,1189,35,1759,SMG
+19,Asia,47,M186,2024-01-31,Classic Casual,20,15,4,1448,1256,37,2041,SMG
+61,Brazil,95,M603,2024-01-31,Clash Squad,22,10,5,1036,1162,14,1391,SMG
+20,North America,35,M197,2024-01-31,Classic Ranked,33,4,0,513,942,20,1603,Assault Rifle
+74,Brazil,13,M734,2024-01-31,Classic Ranked,11,7,4,943,1238,27,1733,Assault Rifle
+19,Asia,47,M182,2024-02-01,Classic Casual,25,3,0,50,1101,15,1668,Assault Rifle
+15,North America,26,M145,2024-02-01,Classic Ranked,28,1,0,115,1094,25,1968,Sniper Rifle
+21,Brazil,55,M206,2024-02-02,Classic Casual,46,1,0,50,734,7,1003,SMG
+92,Asia,54,M911,2024-02-03,Classic Ranked,12,3,0,313,1281,11,1954,Assault Rifle
+5,Europe,51,M050,2024-02-04,Classic Ranked,10,15,3,1613,1292,25,1913,SMG
+85,Asia,54,M843,2024-02-05,Classic Ranked,45,2,0,311,757,18,1237,Shotgun
+35,Middle East,74,M345,2024-02-05,Classic Casual,35,11,0,986,1084,9,1611,Assault Rifle
+86,Asia,73,M859,2024-02-06,Clash Squad,36,3,0,650,894,6,1381,Assault Rifle
+55,Middle East,66,M545,2024-02-06,Classic Ranked,40,2,0,244,1275,37,2227,LMG
+32,North America,60,M312,2024-02-09,Clash Squad,2,15,3,1616,1309,27,1811,Sniper Rifle
+81,Europe,47,M801,2024-02-10,Classic Ranked,27,6,4,398,1230,17,1894,Assault Rifle
+5,Europe,51,M041,2024-02-12,Classic Ranked,42,0,0,50,1230,10,1961,Assault Rifle
+17,North America,23,M161,2024-02-17,Classic Casual,38,0,0,50,1026,15,1476,LMG
+89,North America,86,M882,2024-02-18,Classic Casual,1,13,7,1081,1315,30,1925,Assault Rifle
+16,Brazil,15,M157,2024-02-22,Classic Ranked,7,15,2,1372,1315,8,2228,LMG
+65,Brazil,14,M642,2024-02-22,Classic Casual,46,0,0,50,1156,1,1589,Assault Rifle
+94,Middle East,62,M937,2024-02-23,Classic Casual,42,5,2,490,960,26,1199,SMG
+63,Europe,24,M623,2024-02-24,Clash Squad,28,15,3,1404,1170,22,1739,SMG
+57,North America,69,M568,2024-02-24,Clash Squad,10,15,3,1602,1278,8,1976,SMG
+99,Brazil,34,M987,2024-02-26,Classic Ranked,31,2,0,166,1138,1,1848,Assault Rifle
+55,Middle East,66,M549,2024-02-26,Classic Ranked,21,4,1,864,1319,4,2163,SMG
+47,Brazil,38,M464,2024-02-29,Classic Ranked,26,15,9,1344,1078,0,2156,SMG
+100,Asia,66,M996,2024-03-01,Classic Ranked,23,15,8,1639,1270,38,1847,Assault Rifle
+68,Brazil,88,M677,2024-03-04,Classic Casual,23,8,3,537,1125,6,1338,Sniper Rifle
+91,Middle East,35,M907,2024-03-07,Classic Ranked,24,15,6,1608,1028,22,1410,Assault Rifle
+12,Middle East,98,M119,2024-03-07,Clash Squad,42,3,1,504,1249,30,2079,Shotgun
+68,Brazil,88,M671,2024-03-10,Classic Ranked,18,7,3,796,1115,5,1545,Sniper Rifle
+36,Europe,54,M360,2024-03-10,Classic Casual,44,0,0,50,917,15,1063,Assault Rifle
+36,Europe,54,M352,2024-03-10,Classic Ranked,29,5,2,568,1193,3,1805,Assault Rifle
+34,Asia,58,M336,2024-03-13,Clash Squad,1,12,0,1258,1315,11,2000,Pistol
+76,Brazil,53,M756,2024-03-17,Classic Ranked,32,13,8,1217,1283,11,2008,Sniper Rifle
+13,Europe,75,M127,2024-03-17,Clash Squad,36,2,0,264,1091,7,1652,Assault Rifle
+71,Asia,86,M701,2024-03-18,Classic Casual,10,0,0,50,1315,4,1885,LMG
+7,Middle East,38,M067,2024-03-19,Classic Casual,42,1,0,50,816,2,1156,Assault Rifle
+23,North America,98,M227,2024-03-20,Classic Ranked,14,5,2,474,1245,24,1453,Assault Rifle
+19,Asia,47,M187,2024-03-20,Classic Casual,28,11,6,1203,1256,35,1818,Assault Rifle
+37,Middle East,94,M361,2024-03-22,Classic Casual,48,1,0,234,1275,20,1696,Sniper Rifle
+33,North America,91,M328,2024-03-24,Classic Ranked,13,15,8,1206,1183,4,1998,Assault Rifle
+30,North America,60,M292,2024-03-25,Clash Squad,20,13,1,1442,1082,8,1692,Shotgun
+72,Europe,17,M711,2024-03-27,Classic Casual,29,2,0,133,1214,11,1802,Assault Rifle
+1,North America,61,M001,2024-03-28,Classic Casual,34,8,0,922,1052,5,1447,Shotgun
+12,Middle East,98,M115,2024-03-28,Classic Ranked,7,15,8,1509,1254,14,1724,Shotgun
+97,Europe,48,M962,2024-03-29,Classic Ranked,49,0,0,50,1000,21,1653,Sniper Rifle
+78,North America,52,M778,2024-03-30,Clash Squad,43,2,0,217,909,15,1405,Assault Rifle
+19,Asia,47,M190,2024-03-30,Classic Casual,22,1,0,277,1137,15,1424,SMG
+24,Asia,83,M238,2024-03-31,Classic Casual,1,8,5,911,1317,11,2022,SMG
+33,North America,91,M323,2024-04-01,Classic Ranked,26,15,9,1499,1178,27,1658,LMG
+17,North America,23,M166,2024-04-01,Classic Ranked,49,0,0,131,1196,3,1782,Assault Rifle
+29,North America,53,M283,2024-04-05,Clash Squad,27,13,5,1493,1184,0,1721,Assault Rifle
+84,Europe,33,M837,2024-04-10,Classic Ranked,24,9,3,885,1193,35,1963,Assault Rifle
+49,Brazil,41,M485,2024-04-12,Classic Ranked,42,3,0,453,890,15,1365,LMG
+72,Europe,17,M714,2024-04-13,Classic Ranked,27,9,4,1215,1159,23,1880,Assault Rifle
+74,Brazil,13,M733,2024-04-15,Classic Casual,37,8,5,650,1049,9,1608,Assault Rifle
+27,Middle East,26,M261,2024-04-15,Classic Casual,25,15,4,1465,1209,33,2034,Sniper Rifle
+6,Brazil,59,M053,2024-04-15,Classic Ranked,2,5,3,468,1308,0,1664,Sniper Rifle
+43,North America,44,M428,2024-04-18,Clash Squad,46,0,0,50,1223,25,1910,Shotgun
+12,Middle East,98,M118,2024-04-18,Classic Casual,41,1,0,50,1244,19,1773,Assault Rifle
+65,Brazil,14,M641,2024-04-19,Clash Squad,48,1,0,50,1138,2,1821,SMG
+67,Brazil,78,M665,2024-04-20,Classic Ranked,30,5,1,688,1110,16,1712,SMG
+24,Asia,83,M237,2024-04-20,Classic Ranked,35,9,2,542,1118,9,1385,Assault Rifle
+32,North America,60,M315,2024-04-20,Clash Squad,48,0,0,50,1183,17,1932,SMG
+1,North America,61,M009,2024-04-21,Classic Ranked,26,7,0,638,1195,16,1551,Sniper Rifle
+89,North America,86,M889,2024-04-21,Classic Casual,34,2,0,363,1282,24,1964,Pistol
+57,North America,69,M566,2024-04-22,Classic Ranked,10,7,0,573,1246,15,1921,Sniper Rifle
+81,Europe,47,M806,2024-04-26,Classic Casual,21,5,3,628,1297,0,1917,Assault Rifle
+45,Brazil,90,M444,2024-04-29,Classic Casual,16,3,0,50,1238,9,2299,Pistol
+10,Europe,78,M099,2024-05-02,Classic Ranked,24,4,0,358,1208,12,2036,SMG
+33,North America,91,M330,2024-05-02,Classic Ranked,31,6,3,629,1244,18,2171,SMG
+84,Europe,33,M838,2024-05-03,Classic Casual,32,10,0,950,1248,6,1937,Assault Rifle
+4,Europe,72,M034,2024-05-04,Classic Casual,31,9,1,998,1307,25,1912,Assault Rifle
+71,Asia,86,M710,2024-05-05,Classic Ranked,8,13,8,1390,1275,19,2342,Pistol
+22,Europe,64,M215,2024-05-06,Classic Ranked,23,13,4,1463,1227,13,1539,Assault Rifle
+88,Asia,41,M877,2024-05-07,Classic Casual,36,7,3,929,1300,38,1922,Assault Rifle
+76,Brazil,53,M753,2024-05-08,Classic Ranked,32,5,1,332,1177,19,1688,Shotgun
+14,Brazil,39,M135,2024-05-11,Clash Squad,1,7,3,563,1313,9,1954,Assault Rifle
+2,Europe,33,M015,2024-05-11,Classic Ranked,14,14,1,1440,1204,28,1522,Assault Rifle
+88,Asia,41,M872,2024-05-11,Classic Ranked,4,15,7,1448,1267,25,1740,Assault Rifle
+15,North America,26,M147,2024-05-13,Classic Casual,9,1,0,50,1276,27,1772,Sniper Rifle
+23,North America,98,M223,2024-05-14,Classic Ranked,41,4,2,627,889,4,1523,SMG
+28,Brazil,70,M280,2024-05-16,Clash Squad,7,8,4,801,1249,35,1684,Sniper Rifle
+69,North America,26,M685,2024-05-16,Clash Squad,1,5,0,515,1307,26,2056,Sniper Rifle
+56,Asia,50,M557,2024-05-17,Classic Casual,2,15,9,1676,1313,3,2239,Assault Rifle
+50,North America,60,M491,2024-05-18,Classic Ranked,2,15,4,1405,1313,22,1999,Assault Rifle
+25,Asia,21,M245,2024-05-19,Classic Casual,32,4,2,343,1220,8,1809,LMG
+93,Middle East,55,M930,2024-05-20,Classic Ranked,18,3,1,118,1125,17,1915,Assault Rifle
+31,Middle East,24,M310,2024-05-25,Clash Squad,45,2,0,357,917,19,1168,Assault Rifle
+23,North America,98,M224,2024-05-25,Classic Ranked,8,15,6,1557,1300,4,2084,LMG
+5,Europe,51,M049,2024-05-26,Clash Squad,45,1,0,111,1200,27,2066,SMG
+54,Europe,77,M531,2024-05-27,Classic Ranked,30,14,5,1404,1212,26,1979,Shotgun
+10,Europe,78,M096,2024-05-27,Classic Casual,27,2,0,115,1238,4,1945,Assault Rifle
+73,Europe,34,M727,2024-05-28,Clash Squad,39,3,1,367,1239,23,1829,Assault Rifle
+13,Europe,75,M130,2024-05-30,Clash Squad,35,9,2,562,1201,30,1946,Shotgun
+48,Europe,86,M472,2024-05-30,Clash Squad,33,6,4,314,1085,9,1528,SMG
+58,Brazil,62,M577,2024-05-31,Classic Ranked,10,5,0,410,1199,10,1921,Shotgun
+32,North America,60,M314,2024-06-01,Classic Ranked,11,15,8,1496,1222,33,2008,Shotgun
+2,Europe,33,M011,2024-06-01,Clash Squad,36,9,4,655,891,23,766,SMG
+75,Europe,78,M750,2024-06-04,Classic Casual,9,12,2,1017,1223,0,2044,Assault Rifle
+96,Middle East,78,M954,2024-06-04,Clash Squad,25,14,5,1235,1092,22,1407,Sniper Rifle
+13,Europe,75,M124,2024-06-05,Clash Squad,25,6,3,431,1188,33,1910,Assault Rifle
+83,Europe,54,M823,2024-06-07,Clash Squad,21,15,9,1586,1054,7,1805,Assault Rifle
+41,North America,44,M403,2024-06-07,Classic Casual,29,5,2,473,1019,11,1446,Assault Rifle
+5,Europe,51,M042,2024-06-08,Classic Ranked,23,0,0,136,1044,2,1512,Pistol
+75,Europe,78,M749,2024-06-09,Classic Ranked,39,6,4,772,1315,20,1885,Assault Rifle
+44,Brazil,78,M433,2024-06-09,Classic Ranked,46,1,0,50,1006,8,1445,Assault Rifle
+43,North America,44,M427,2024-06-09,Classic Ranked,18,12,1,1002,1307,33,1735,Pistol
+51,North America,20,M503,2024-06-15,Classic Ranked,6,15,6,1493,1243,11,1563,Assault Rifle
+40,Brazil,53,M399,2024-06-17,Classic Casual,25,12,5,1108,1074,22,1614,Assault Rifle
+100,Asia,66,M995,2024-06-18,Classic Casual,26,10,5,1199,1116,14,1659,Assault Rifle
+64,Brazil,48,M638,2024-06-20,Classic Ranked,23,15,7,1750,1236,30,2005,Shotgun
+46,Asia,39,M451,2024-06-20,Classic Ranked,24,15,0,1484,1109,19,1626,Sniper Rifle
+4,Europe,72,M039,2024-06-21,Classic Ranked,5,15,1,1317,1255,4,2116,Shotgun
+28,Brazil,70,M275,2024-06-23,Classic Ranked,2,15,1,1613,1316,19,2057,Sniper Rifle
+37,Middle East,94,M366,2024-06-25,Classic Ranked,42,4,2,413,962,23,1247,Shotgun
+48,Europe,86,M479,2024-06-26,Classic Ranked,37,9,5,568,1100,5,1617,Sniper Rifle
+41,North America,44,M406,2024-06-29,Classic Ranked,3,15,9,1669,1300,38,1744,Assault Rifle
+89,North America,86,M881,2024-06-29,Classic Casual,26,12,0,1077,1029,7,1626,SMG
+38,Europe,85,M377,2024-06-29,Classic Casual,46,3,1,557,1065,5,1781,SMG
+1,North America,61,M005,2024-06-30,Classic Ranked,7,1,0,50,1272,3,1980,SMG
+49,Brazil,41,M482,2024-07-01,Classic Casual,7,8,1,792,1278,4,1892,Assault Rifle
+60,Brazil,86,M596,2024-07-03,Classic Ranked,2,15,0,1181,1299,3,1686,Assault Rifle
+57,North America,69,M570,2024-07-03,Classic Casual,7,15,8,1526,1291,28,1955,Sniper Rifle
+13,Europe,75,M121,2024-07-04,Classic Casual,46,2,0,126,736,0,1023,Assault Rifle
+76,Brazil,53,M751,2024-07-05,Classic Casual,39,0,0,70,1229,11,1629,SMG
+57,North America,69,M564,2024-07-07,Classic Ranked,2,6,0,816,1294,18,2142,SMG
+99,Brazil,34,M984,2024-07-10,Clash Squad,6,3,1,245,1281,36,1800,Assault Rifle
+100,Asia,66,M991,2024-07-10,Classic Ranked,29,9,5,786,1084,19,1910,Assault Rifle
+51,North America,20,M506,2024-07-12,Classic Casual,36,2,0,50,1309,9,2117,Assault Rifle
+10,Europe,78,M098,2024-07-13,Clash Squad,1,12,8,1451,1309,16,1775,SMG
+67,Brazil,78,M667,2024-07-14,Classic Ranked,8,15,7,1464,1265,9,1811,SMG
+93,Middle East,55,M922,2024-07-17,Classic Ranked,24,15,5,1565,1101,18,1807,Assault Rifle
+3,Middle East,43,M027,2024-07-19,Classic Ranked,4,15,6,1438,1312,23,2532,Assault Rifle
+63,Europe,24,M627,2024-07-20,Clash Squad,33,4,0,590,983,20,1570,Assault Rifle
+21,Brazil,55,M201,2024-07-22,Classic Casual,12,15,2,1547,1166,18,1490,SMG
+3,Middle East,43,M028,2024-07-23,Classic Ranked,10,3,0,417,1314,33,1900,Shotgun
+7,Middle East,38,M061,2024-07-23,Clash Squad,30,12,7,1086,1211,12,1971,Assault Rifle
+98,Brazil,37,M980,2024-07-24,Clash Squad,9,15,1,1559,1227,33,1907,SMG
+54,Europe,77,M540,2024-07-27,Classic Ranked,8,15,8,1791,1290,26,2009,Assault Rifle
+50,North America,60,M493,2024-07-27,Clash Squad,33,9,4,950,1263,35,1911,LMG
+6,Brazil,59,M058,2024-07-28,Classic Casual,27,10,1,1162,1021,18,1517,Assault Rifle
+56,Asia,50,M551,2024-07-28,Classic Casual,35,8,1,876,891,16,1471,SMG
+64,Brazil,48,M636,2024-07-28,Classic Casual,13,14,5,1174,1165,31,1482,Pistol
+91,Middle East,35,M901,2024-07-30,Classic Ranked,47,0,0,50,873,4,918,Pistol
+35,Middle East,74,M350,2024-07-31,Classic Ranked,33,12,5,1158,894,25,1756,SMG
+71,Asia,86,M705,2024-08-01,Classic Ranked,38,7,0,592,918,25,1482,Assault Rifle
+57,North America,69,M562,2024-08-01,Classic Casual,37,4,0,365,861,4,1283,Assault Rifle
+95,Asia,62,M947,2024-08-02,Classic Ranked,32,0,0,50,1162,25,1511,Assault Rifle
+11,North America,59,M102,2024-08-03,Classic Ranked,19,0,0,50,1292,32,1939,Sniper Rifle
+91,Middle East,35,M910,2024-08-07,Classic Ranked,2,15,7,1362,1297,38,2004,Pistol
+22,Europe,64,M212,2024-08-10,Classic Casual,14,15,0,1469,1250,19,1676,Assault Rifle
+53,North America,74,M530,2024-08-10,Classic Ranked,30,13,4,1246,963,0,1258,Pistol
+77,Asia,56,M769,2024-08-10,Classic Ranked,5,1,0,426,1258,29,1587,SMG
+69,North America,26,M682,2024-08-12,Classic Casual,16,4,1,460,1297,4,1856,Assault Rifle
+75,Europe,78,M742,2024-08-15,Classic Casual,22,15,7,1440,1257,6,1843,Shotgun
+97,Europe,48,M967,2024-08-15,Classic Casual,34,10,1,865,1286,32,1991,Assault Rifle
+86,Asia,73,M854,2024-08-16,Classic Casual,21,14,7,1434,1189,27,1665,Pistol
+47,Brazil,38,M463,2024-08-17,Classic Ranked,31,11,1,1113,997,11,1314,Assault Rifle
+18,Europe,51,M180,2024-08-18,Clash Squad,18,4,1,396,1247,19,1882,SMG
+58,Brazil,62,M576,2024-08-20,Classic Ranked,5,15,7,1679,1280,23,1746,SMG
+55,Middle East,66,M542,2024-08-23,Classic Ranked,36,4,0,414,1238,7,1606,SMG
+62,North America,69,M617,2024-08-26,Classic Casual,6,15,1,1414,1289,18,2131,SMG
+40,Brazil,53,M397,2024-08-26,Classic Ranked,2,7,2,814,1297,13,1804,LMG
+16,Brazil,15,M154,2024-08-27,Classic Casual,27,11,1,1040,1084,4,1525,Pistol
+2,Europe,33,M018,2024-08-29,Classic Ranked,28,14,5,1277,1216,21,1620,SMG
+78,North America,52,M775,2024-09-01,Classic Ranked,29,3,2,673,1035,0,1495,Sniper Rifle
+76,Brazil,53,M758,2024-09-01,Classic Ranked,12,7,4,825,1290,32,2162,Assault Rifle
+47,Brazil,38,M465,2024-09-04,Clash Squad,15,15,10,1628,1203,0,1852,SMG
+7,Middle East,38,M068,2024-09-04,Classic Ranked,24,15,9,1460,1286,35,1929,Assault Rifle
+86,Asia,73,M860,2024-09-06,Classic Casual,17,4,2,270,1307,20,2042,Pistol
+55,Middle East,66,M547,2024-09-07,Classic Casual,28,13,7,1257,1078,9,1449,Sniper Rifle
+16,Brazil,15,M159,2024-09-08,Classic Ranked,43,4,1,170,830,10,1265,Sniper Rifle
+87,Asia,17,M862,2024-09-11,Classic Ranked,33,4,2,290,1007,7,1335,Shotgun
+80,North America,83,M798,2024-09-14,Classic Casual,27,15,0,1437,1218,4,1432,Assault Rifle
+47,Brazil,38,M461,2024-09-14,Classic Casual,37,3,1,183,851,6,1148,Assault Rifle
+48,Europe,86,M471,2024-09-15,Classic Ranked,32,6,2,683,1073,18,1444,LMG
+35,Middle East,74,M346,2024-09-15,Classic Casual,14,15,5,1557,1241,20,1879,Shotgun
+43,North America,44,M421,2024-09-16,Classic Casual,19,11,3,840,1106,29,1508,Assault Rifle
+3,Middle East,43,M030,2024-09-17,Clash Squad,10,15,0,1310,1278,19,1982,SMG
+59,North America,63,M590,2024-09-18,Classic Ranked,34,0,0,216,1129,20,1732,Pistol
+85,Asia,54,M848,2024-09-20,Classic Casual,14,7,1,810,1257,23,2066,Sniper Rifle
+75,Europe,78,M744,2024-09-23,Classic Casual,47,2,0,245,1118,19,1349,Pistol
+22,Europe,64,M220,2024-09-25,Classic Ranked,31,9,2,937,982,14,1658,SMG
+79,North America,90,M783,2024-09-25,Classic Ranked,12,15,2,1254,1179,17,1502,Shotgun
+21,Brazil,55,M207,2024-09-25,Classic Ranked,10,15,8,1646,1248,18,1764,Sniper Rifle
+10,Europe,78,M095,2024-09-25,Classic Ranked,49,0,0,50,785,13,888,Sniper Rifle
+40,Brazil,53,M394,2024-09-25,Clash Squad,9,15,9,1416,1221,34,1829,Assault Rifle
+95,Asia,62,M949,2024-09-26,Classic Casual,35,4,2,185,1049,13,1470,SMG
+9,Middle East,61,M085,2024-09-27,Classic Ranked,38,1,0,138,1082,3,1588,Sniper Rifle
+43,North America,44,M424,2024-09-30,Classic Ranked,24,0,0,50,1219,28,2040,SMG
+65,Brazil,14,M644,2024-10-01,Classic Ranked,38,6,1,707,1284,12,1731,Assault Rifle
+41,North America,44,M401,2024-10-06,Classic Casual,10,15,1,1717,1213,16,2494,Assault Rifle
+49,Brazil,41,M488,2024-10-07,Classic Ranked,4,0,0,50,1312,20,2045,SMG
+78,North America,52,M772,2024-10-07,Classic Ranked,26,6,3,744,1238,29,2173,SMG
+24,Asia,83,M234,2024-10-14,Clash Squad,39,7,2,767,1133,27,1927,SMG
+6,Brazil,59,M051,2024-10-15,Clash Squad,5,15,4,1604,1274,24,1642,Sniper Rifle
+51,North America,20,M509,2024-10-15,Classic Ranked,32,9,1,985,1205,6,1796,SMG
+26,Middle East,40,M260,2024-10-17,Classic Ranked,47,0,0,50,1074,0,1774,SMG
+9,Middle East,61,M082,2024-10-17,Classic Ranked,22,15,1,1237,1255,1,1585,Assault Rifle
+9,Middle East,61,M086,2024-10-18,Classic Ranked,18,1,0,278,1173,28,2031,Assault Rifle
+21,Brazil,55,M210,2024-10-19,Classic Ranked,20,4,2,358,1134,6,1643,SMG
+1,North America,61,M004,2024-10-20,Classic Ranked,29,2,0,119,1273,24,1847,Sniper Rifle
+84,Europe,33,M833,2024-10-22,Classic Ranked,33,10,3,1232,1248,33,1647,Assault Rifle
+63,Europe,24,M630,2024-10-22,Classic Ranked,17,6,2,657,1118,2,1366,Sniper Rifle
+47,Brazil,38,M469,2024-10-23,Classic Ranked,22,6,1,667,1175,24,1724,SMG
+66,North America,12,M656,2024-10-23,Classic Ranked,44,0,0,159,876,10,1261,SMG
+18,Europe,51,M173,2024-10-24,Classic Ranked,22,15,9,1505,1087,4,1153,Assault Rifle
+80,North America,83,M799,2024-10-25,Classic Casual,14,2,0,200,1287,5,1489,Shotgun
+65,Brazil,14,M649,2024-10-25,Classic Ranked,48,1,0,50,1148,9,1829,Shotgun
+56,Asia,50,M554,2024-10-26,Classic Ranked,33,3,0,264,986,18,1711,Assault Rifle
+76,Brazil,53,M755,2024-10-27,Classic Ranked,1,9,4,758,1315,11,2489,Assault Rifle
+66,North America,12,M657,2024-10-27,Classic Ranked,48,1,0,50,994,10,1216,Pistol
+44,Brazil,78,M432,2024-10-27,Classic Casual,27,4,1,325,1158,6,1964,Assault Rifle
+39,Asia,25,M390,2024-10-28,Classic Casual,30,6,0,448,1044,27,1368,Shotgun
+27,Middle East,26,M269,2024-10-29,Classic Casual,30,2,0,275,1244,35,1663,SMG
+68,Brazil,88,M675,2024-10-31,Classic Ranked,1,13,5,1396,1310,31,1866,SMG
+40,Brazil,53,M392,2024-11-02,Classic Ranked,44,4,2,434,1063,13,1401,Sniper Rifle
+100,Asia,66,M997,2024-11-02,Classic Casual,48,0,0,50,1241,31,1948,SMG
+26,Middle East,40,M252,2024-11-02,Classic Casual,14,8,1,1039,1135,23,1735,Assault Rifle
+34,Asia,58,M335,2024-11-04,Clash Squad,13,15,6,1746,1207,10,1810,SMG
+28,Brazil,70,M272,2024-11-06,Classic Ranked,9,12,5,974,1275,18,1914,SMG
+80,North America,83,M792,2024-11-06,Classic Ranked,15,15,1,1622,1243,27,1741,LMG
+17,North America,23,M165,2024-11-06,Classic Ranked,18,4,0,285,1300,11,1927,Assault Rifle
+32,North America,60,M320,2024-11-07,Classic Casual,26,4,2,503,984,18,1620,Assault Rifle
+7,Middle East,38,M063,2024-11-12,Classic Ranked,5,15,6,1459,1312,11,2035,Assault Rifle
+40,Brazil,53,M398,2024-11-12,Classic Ranked,18,15,1,1238,1209,29,1543,Assault Rifle
+61,Brazil,95,M610,2024-11-13,Classic Casual,14,13,5,1222,1195,12,1797,Sniper Rifle
+5,Europe,51,M046,2024-11-15,Classic Ranked,47,0,0,50,850,18,1072,Assault Rifle
+26,Middle East,40,M251,2024-11-15,Classic Ranked,42,0,0,50,1281,4,2008,Sniper Rifle
+33,North America,91,M326,2024-11-15,Classic Casual,17,15,2,1443,1099,5,1491,Sniper Rifle
+3,Middle East,43,M029,2024-11-16,Classic Ranked,46,1,0,50,786,6,1060,Assault Rifle
+86,Asia,73,M851,2024-11-18,Classic Casual,43,3,0,334,1144,23,1695,LMG
+31,Middle East,24,M308,2024-11-19,Classic Casual,37,7,3,482,1245,25,1790,Assault Rifle
+94,Middle East,62,M935,2024-11-19,Classic Ranked,14,1,0,50,1242,15,2099,Assault Rifle
+67,Brazil,78,M662,2024-11-19,Clash Squad,2,14,3,1264,1296,15,2062,LMG
+52,North America,95,M515,2024-11-20,Classic Ranked,20,14,1,1252,1170,34,1490,Assault Rifle
+14,Brazil,39,M139,2024-11-20,Classic Ranked,5,15,0,1702,1291,34,1980,Assault Rifle
+94,Middle East,62,M938,2024-11-20,Classic Ranked,47,1,0,50,1102,5,1698,SMG
+15,North America,26,M142,2024-11-21,Classic Casual,11,15,8,1173,1220,18,1946,Assault Rifle
+47,Brazil,38,M466,2024-11-22,Classic Ranked,49,0,0,59,1028,14,1371,Assault Rifle
+79,North America,90,M787,2024-11-23,Classic Ranked,2,15,9,1285,1296,6,1721,Sniper Rifle
+90,Middle East,66,M893,2024-11-27,Classic Ranked,9,15,4,1427,1215,18,1672,Sniper Rifle
+11,North America,59,M108,2024-11-27,Clash Squad,16,13,7,1434,1114,7,2090,SMG
+28,Brazil,70,M274,2024-11-28,Classic Casual,30,5,2,400,1218,2,1590,SMG
+98,Brazil,37,M973,2024-11-28,Clash Squad,44,2,0,379,967,26,1526,Sniper Rifle
+19,Asia,47,M183,2024-11-29,Classic Casual,38,2,0,97,1115,10,1589,Sniper Rifle
+44,Brazil,78,M434,2024-11-29,Classic Casual,48,0,0,50,836,12,1528,SMG
+2,Europe,33,M019,2024-11-30,Classic Casual,47,1,0,263,730,6,1267,Assault Rifle
+99,Brazil,34,M988,2024-11-30,Classic Ranked,45,0,0,145,980,12,1466,Sniper Rifle
+73,Europe,34,M725,2024-11-30,Classic Ranked,24,7,3,802,1149,32,1805,Assault Rifle
+79,North America,90,M782,2024-12-02,Classic Ranked,19,5,2,411,1213,8,1682,Assault Rifle
+11,North America,59,M101,2024-12-04,Classic Casual,48,0,0,50,1164,12,1941,LMG
+91,Middle East,35,M908,2024-12-05,Classic Ranked,31,9,0,967,1299,31,2202,SMG
+74,Brazil,13,M732,2024-12-07,Classic Casual,47,0,0,72,1011,1,1602,Shotgun
+32,North America,60,M316,2024-12-09,Classic Ranked,47,0,0,112,953,12,1425,Sniper Rifle
+73,Europe,34,M729,2024-12-09,Classic Ranked,31,7,1,947,1142,19,1716,Assault Rifle
+30,North America,60,M291,2024-12-09,Classic Casual,22,15,7,1315,1291,20,1613,SMG
+92,Asia,54,M917,2024-12-10,Classic Ranked,41,1,0,336,1082,19,1610,SMG
+84,Europe,33,M836,2024-12-10,Classic Ranked,39,2,0,220,1254,28,2047,Assault Rifle
+66,North America,12,M651,2024-12-10,Clash Squad,43,2,0,205,817,3,869,Sniper Rifle
+85,Asia,54,M842,2024-12-11,Clash Squad,47,1,0,93,1064,13,1625,SMG
+60,Brazil,86,M597,2024-12-12,Classic Ranked,28,8,3,908,1068,31,1639,Pistol
+81,Europe,47,M810,2024-12-13,Classic Casual,49,0,0,153,1049,1,1903,Pistol
+75,Europe,78,M743,2024-12-14,Classic Casual,16,15,2,1580,1307,15,2251,Sniper Rifle
+33,North America,91,M321,2024-12-14,Classic Casual,39,8,5,840,1314,9,1820,Assault Rifle
+45,Brazil,90,M446,2024-12-14,Classic Casual,25,1,0,50,1245,15,2305,Assault Rifle
+24,Asia,83,M231,2024-12-14,Classic Ranked,41,4,2,327,1092,25,1709,SMG
+50,North America,60,M496,2024-12-15,Clash Squad,36,1,0,50,851,21,1010,SMG
+33,North America,91,M327,2024-12-17,Classic Ranked,41,3,1,153,987,22,1386,Shotgun
+20,North America,35,M191,2024-12-18,Classic Casual,40,3,1,351,1257,24,1868,Shotgun
+43,North America,44,M422,2024-12-19,Classic Casual,2,12,2,1400,1305,7,2116,Assault Rifle
+75,Europe,78,M748,2024-12-21,Classic Ranked,8,15,7,1525,1304,12,1916,Shotgun
+88,Asia,41,M875,2024-12-22,Classic Ranked,9,15,2,1385,1270,28,1960,SMG
+68,Brazil,88,M673,2024-12-23,Classic Ranked,44,0,0,187,1057,20,1538,Assault Rifle
+51,North America,20,M501,2024-12-24,Classic Ranked,34,8,2,797,1291,27,2053,Assault Rifle
+54,Europe,77,M536,2024-12-25,Classic Ranked,6,15,2,1814,1278,34,2165,Assault Rifle
+43,North America,44,M426,2024-12-26,Classic Ranked,6,15,3,1923,1277,6,1837,SMG
+15,North America,26,M150,2024-12-27,Classic Ranked,46,1,0,209,1233,17,1682,Assault Rifle
+86,Asia,73,M853,2024-12-27,Classic Ranked,33,7,1,611,1073,17,1927,Assault Rifle
+94,Middle East,62,M934,2024-12-27,Classic Casual,44,2,0,154,916,0,1565,Assault Rifle
+6,Brazil,59,M055,2024-12-27,Clash Squad,41,1,0,228,895,10,1420,LMG
+17,North America,23,M162,2024-12-29,Clash Squad,7,15,10,1667,1229,25,2049,SMG
+19,Asia,47,M181,2024-12-29,Classic Casual,19,15,6,1384,1075,17,1287,Sniper Rifle
+78,North America,52,M773,2024-12-31,Classic Ranked,20,11,5,1137,1250,12,1716,Assault Rifle
+29,North America,53,M284,2025-01-01,Classic Ranked,28,15,9,1387,1132,11,1815,Assault Rifle
+28,Brazil,70,M276,2025-01-01,Classic Ranked,10,15,10,1407,1312,27,1965,SMG
+21,Brazil,55,M208,2025-01-02,Classic Ranked,46,1,0,309,1145,21,1810,Assault Rifle
+20,North America,35,M192,2025-01-04,Classic Casual,18,10,2,990,1164,31,2196,SMG
+72,Europe,17,M716,2025-01-04,Classic Ranked,43,1,0,50,1268,20,1943,Assault Rifle
+75,Europe,78,M747,2025-01-05,Classic Casual,41,6,3,729,1031,15,1527,Pistol
+27,Middle East,26,M264,2025-01-05,Clash Squad,9,15,1,1609,1282,3,1536,Sniper Rifle
+96,Middle East,78,M952,2025-01-07,Classic Casual,21,15,2,1446,1231,34,2084,SMG
+36,Europe,54,M355,2025-01-07,Classic Ranked,27,7,3,667,1162,21,1634,Assault Rifle
+17,North America,23,M169,2025-01-08,Classic Casual,23,15,0,1442,1072,18,1461,SMG
+45,Brazil,90,M442,2025-01-08,Classic Casual,29,1,0,74,1035,27,1171,SMG
+88,Asia,41,M880,2025-01-08,Classic Ranked,6,1,0,324,1288,32,2113,Shotgun
+28,Brazil,70,M279,2025-01-09,Classic Ranked,14,1,0,267,1287,35,2106,SMG
+9,Middle East,61,M090,2025-01-10,Classic Ranked,12,3,1,179,1186,31,2262,Assault Rifle
+80,North America,83,M795,2025-01-13,Classic Ranked,16,12,2,1530,1234,30,2079,SMG
+73,Europe,34,M730,2025-01-15,Classic Casual,31,12,0,1293,1151,8,1529,Shotgun
+90,Middle East,66,M892,2025-01-17,Clash Squad,46,2,1,343,1276,7,1617,Shotgun
+47,Brazil,38,M462,2025-01-17,Classic Ranked,6,3,0,584,1263,27,1841,Assault Rifle
+44,Brazil,78,M439,2025-01-19,Classic Casual,46,0,0,188,1225,28,1867,Assault Rifle
+22,Europe,64,M211,2025-01-20,Classic Ranked,4,5,0,344,1285,37,1964,Shotgun
+81,Europe,47,M803,2025-01-20,Clash Squad,23,11,0,1306,1202,26,1585,Assault Rifle
+29,North America,53,M285,2025-01-21,Classic Ranked,11,13,0,1497,1238,19,1913,Assault Rifle
+93,Middle East,55,M929,2025-01-22,Classic Ranked,20,15,0,1476,1186,30,1710,Sniper Rifle
+15,North America,26,M148,2025-01-23,Classic Casual,13,8,5,920,1236,7,2295,SMG
+24,Asia,83,M235,2025-01-23,Classic Ranked,9,6,0,612,1313,33,1863,Assault Rifle
+60,Brazil,86,M591,2025-01-24,Classic Ranked,19,15,6,1315,1280,36,1915,Pistol
+80,North America,83,M800,2025-01-27,Clash Squad,39,1,0,329,937,21,1361,Shotgun
+89,North America,86,M884,2025-01-28,Classic Casual,40,2,1,117,945,19,1391,Shotgun
+37,Middle East,94,M367,2025-01-28,Classic Casual,34,6,4,523,1307,36,1859,Assault Rifle
+48,Europe,86,M476,2025-01-28,Classic Ranked,48,1,0,50,1166,18,2077,Sniper Rifle
+70,North America,30,M700,2025-01-28,Classic Ranked,31,8,0,974,1229,25,2079,LMG
+4,Europe,72,M038,2025-01-28,Clash Squad,15,8,1,862,1142,2,1808,Sniper Rifle
+71,Asia,86,M704,2025-01-30,Classic Casual,37,7,3,703,924,5,1237,Pistol
+39,Asia,25,M383,2025-01-30,Classic Ranked,49,0,0,50,1064,17,1597,SMG
+17,North America,23,M164,2025-01-30,Classic Ranked,14,15,4,1421,1152,30,1814,SMG
+100,Asia,66,M993,2025-01-30,Classic Casual,22,0,0,50,1274,20,1769,Shotgun
+13,Europe,75,M126,2025-01-31,Classic Ranked,44,1,0,89,1183,8,1672,SMG
+35,Middle East,74,M344,2025-02-01,Classic Ranked,30,12,6,1161,1026,10,1456,Shotgun
+65,Brazil,14,M648,2025-02-01,Classic Ranked,15,0,0,151,1307,8,2108,Assault Rifle
+36,Europe,54,M354,2025-02-02,Classic Casual,45,2,0,184,816,17,1471,SMG
+26,Middle East,40,M258,2025-02-02,Classic Casual,21,7,1,826,1218,29,1430,Assault Rifle
+35,Middle East,74,M347,2025-02-05,Classic Casual,24,7,2,868,1193,0,1811,SMG
+13,Europe,75,M128,2025-02-07,Classic Ranked,10,15,7,1610,1247,7,1934,Assault Rifle
+69,North America,26,M681,2025-02-07,Clash Squad,3,3,1,477,1280,34,2122,Assault Rifle
+32,North America,60,M317,2025-02-09,Classic Ranked,39,2,0,204,849,5,919,Pistol
+34,Asia,58,M338,2025-02-09,Clash Squad,37,8,0,691,980,8,1204,Sniper Rifle
+93,Middle East,55,M923,2025-02-10,Classic Ranked,23,15,4,1367,1173,30,1684,Sniper Rifle
+8,Middle East,98,M074,2025-02-12,Classic Ranked,30,14,1,1220,1175,12,1996,Assault Rifle
+73,Europe,34,M721,2025-02-13,Classic Casual,13,15,3,1550,1280,9,2009,Assault Rifle
+16,Brazil,15,M153,2025-02-14,Classic Ranked,12,3,2,121,1211,11,1809,SMG
+53,North America,74,M524,2025-02-15,Clash Squad,23,15,1,1475,1277,9,1732,SMG
+84,Europe,33,M840,2025-02-16,Classic Ranked,6,15,5,1267,1299,13,2224,Sniper Rifle
+70,North America,30,M693,2025-02-16,Clash Squad,30,14,4,1201,1311,15,1902,Sniper Rifle
+63,Europe,24,M621,2025-02-17,Classic Ranked,36,3,2,201,1011,22,1274,SMG
+95,Asia,62,M944,2025-02-19,Classic Ranked,5,15,8,1338,1312,3,1883,Assault Rifle
+99,Brazil,34,M982,2025-02-19,Classic Ranked,38,3,1,205,1211,22,1567,SMG
+27,Middle East,26,M265,2025-02-22,Classic Casual,32,12,3,1295,1033,22,1198,Assault Rifle
+38,Europe,85,M374,2025-02-23,Classic Casual,14,15,0,1233,1282,5,2116,Assault Rifle
+53,North America,74,M523,2025-02-23,Classic Ranked,49,0,0,283,708,18,984,SMG
+4,Europe,72,M035,2025-02-23,Classic Casual,34,3,0,454,1196,21,2051,Assault Rifle
+11,North America,59,M103,2025-02-28,Clash Squad,31,5,3,592,994,13,1207,SMG
+10,Europe,78,M092,2025-03-01,Classic Ranked,41,2,0,315,1097,10,1588,Assault Rifle
+14,Brazil,39,M132,2025-03-02,Classic Casual,16,8,0,716,1284,15,1582,Pistol
+79,North America,90,M788,2025-03-04,Clash Squad,5,2,0,210,1287,27,1696,Assault Rifle
+41,North America,44,M407,2025-03-04,Classic Ranked,49,0,0,50,1020,9,1552,SMG
+60,Brazil,86,M592,2025-03-04,Classic Ranked,11,15,6,1411,1258,25,1989,Assault Rifle
+22,Europe,64,M219,2025-03-05,Clash Squad,36,3,1,344,1066,17,1831,Pistol
+31,Middle East,24,M307,2025-03-05,Classic Ranked,25,8,4,790,1112,16,1853,Sniper Rifle
+97,Europe,48,M965,2025-03-06,Classic Casual,26,1,0,50,1209,26,1830,SMG
+37,Middle East,94,M370,2025-03-07,Clash Squad,22,4,2,351,1244,18,1456,Sniper Rifle
+54,Europe,77,M535,2025-03-08,Classic Casual,3,14,5,1468,1302,36,1971,Assault Rifle
+30,North America,60,M295,2025-03-08,Clash Squad,42,2,0,383,1120,13,1390,Assault Rifle
+36,Europe,54,M358,2025-03-08,Classic Ranked,41,2,0,233,1043,6,1475,SMG
+55,Middle East,66,M548,2025-03-10,Classic Ranked,21,15,9,1484,1054,3,1760,Assault Rifle
+70,North America,30,M692,2025-03-10,Classic Ranked,16,15,1,1834,1140,25,1839,Sniper Rifle
+13,Europe,75,M125,2025-03-12,Classic Ranked,29,0,0,50,1191,30,1655,Shotgun
+10,Europe,78,M097,2025-03-12,Classic Ranked,6,1,0,50,1278,38,1999,Assault Rifle
+42,Asia,56,M419,2025-03-14,Classic Ranked,46,2,0,304,816,2,1391,Sniper Rifle
+76,Brazil,53,M759,2025-03-15,Classic Ranked,12,10,0,951,1252,36,1593,Assault Rifle
+74,Brazil,13,M736,2025-03-15,Classic Casual,33,6,2,658,1242,8,1988,Sniper Rifle
+87,Asia,17,M865,2025-03-15,Classic Casual,14,3,0,372,1294,35,1707,Assault Rifle
+36,Europe,54,M356,2025-03-16,Classic Ranked,46,1,0,245,1309,32,1803,Sniper Rifle
+58,Brazil,62,M579,2025-03-16,Classic Ranked,18,10,0,983,1275,20,2078,Pistol
+45,Brazil,90,M441,2025-03-16,Clash Squad,49,0,0,50,1063,1,1467,Shotgun
+92,Asia,54,M918,2025-03-17,Classic Ranked,12,8,3,708,1312,19,1876,Assault Rifle
+80,North America,83,M794,2025-03-17,Classic Ranked,1,14,5,1582,1310,37,1810,Shotgun
+45,Brazil,90,M450,2025-03-22,Classic Ranked,24,9,4,788,1265,11,1972,Sniper Rifle
+89,North America,86,M886,2025-03-24,Clash Squad,1,9,5,905,1315,18,1596,Sniper Rifle
+71,Asia,86,M709,2025-03-24,Classic Ranked,45,2,1,181,828,12,1171,Assault Rifle
+63,Europe,24,M622,2025-03-24,Classic Ranked,2,15,1,1442,1309,25,1850,Assault Rifle
+26,Middle East,40,M254,2025-03-25,Classic Ranked,23,15,5,1579,1274,27,1775,Sniper Rifle
+73,Europe,34,M728,2025-03-25,Classic Casual,4,15,9,1404,1273,31,1990,Assault Rifle
+58,Brazil,62,M580,2025-03-25,Classic Ranked,42,0,0,50,958,15,1255,Assault Rifle
+60,Brazil,86,M599,2025-03-25,Classic Ranked,10,15,7,1939,1199,2,1931,Assault Rifle
+99,Brazil,34,M981,2025-03-26,Classic Casual,6,15,8,1624,1250,3,1978,Assault Rifle
+1,North America,61,M003,2025-03-26,Classic Ranked,36,9,3,755,1195,21,2192,SMG
+92,Asia,54,M912,2025-03-27,Clash Squad,10,15,0,1265,1204,25,2098,LMG
+83,Europe,54,M826,2025-03-27,Classic Ranked,4,11,6,1167,1302,38,2191,Assault Rifle
+79,North America,90,M786,2025-03-29,Classic Ranked,11,2,1,66,1219,9,2057,Assault Rifle
+78,North America,52,M777,2025-03-31,Classic Casual,13,15,0,1452,1308,13,2166,Assault Rifle
+56,Asia,50,M558,2025-03-31,Classic Ranked,26,13,5,1320,1257,13,1412,Assault Rifle
+72,Europe,17,M717,2025-04-02,Classic Casual,14,15,2,1705,1187,21,1309,Sniper Rifle
+8,Middle East,98,M080,2025-04-02,Classic Ranked,9,0,0,50,1266,13,1927,Sniper Rifle
+32,North America,60,M313,2025-04-02,Clash Squad,44,0,0,50,1126,16,1660,Assault Rifle
+48,Europe,86,M475,2025-04-02,Classic Casual,18,8,0,684,1319,9,2340,Assault Rifle
+30,North America,60,M294,2025-04-03,Clash Squad,49,0,0,250,963,26,1297,Assault Rifle
+25,Asia,21,M246,2025-04-03,Classic Casual,40,0,0,312,934,22,1303,Shotgun
+63,Europe,24,M625,2025-04-04,Clash Squad,25,3,0,354,1297,4,1813,Assault Rifle
+93,Middle East,55,M926,2025-04-04,Classic Ranked,36,0,0,50,1289,21,2064,Shotgun
+100,Asia,66,M992,2025-04-05,Clash Squad,10,15,6,1554,1210,22,1933,Assault Rifle
+16,Brazil,15,M160,2025-04-05,Classic Ranked,38,5,0,672,1097,2,1945,SMG
+31,Middle East,24,M306,2025-04-06,Classic Ranked,46,0,0,95,838,2,953,Shotgun
+86,Asia,73,M852,2025-04-06,Classic Ranked,40,7,0,592,972,27,1221,SMG
+61,Brazil,95,M609,2025-04-07,Classic Ranked,23,15,4,1166,1142,6,1914,SMG
+5,Europe,51,M043,2025-04-07,Classic Ranked,17,14,1,1636,1204,15,1839,Assault Rifle
+24,Asia,83,M239,2025-04-08,Classic Ranked,39,0,0,50,899,7,951,Assault Rifle
+42,Asia,56,M415,2025-04-10,Classic Casual,4,15,4,1501,1277,28,1877,Assault Rifle
+69,North America,26,M689,2025-04-10,Classic Ranked,37,10,1,1184,833,11,1377,Sniper Rifle
+9,Middle East,61,M088,2025-04-10,Classic Casual,40,7,2,625,847,16,1440,Assault Rifle
+70,North America,30,M698,2025-04-12,Classic Ranked,12,4,2,525,1211,14,2201,SMG
+6,Brazil,59,M054,2025-04-13,Classic Ranked,1,5,1,453,1309,27,1738,Assault Rifle
+50,North America,60,M500,2025-04-15,Classic Casual,30,14,1,1430,1087,6,1693,SMG
+77,Asia,56,M761,2025-04-17,Classic Ranked,36,10,2,1171,1194,14,1289,Assault Rifle
+7,Middle East,38,M064,2025-04-17,Classic Ranked,46,2,1,385,1154,17,1843,SMG
+40,Brazil,53,M400,2025-04-17,Clash Squad,30,9,4,1135,1074,24,1531,Pistol
+48,Europe,86,M473,2025-04-22,Classic Ranked,10,15,2,1434,1260,6,1487,Assault Rifle
+59,North America,63,M587,2025-04-23,Classic Ranked,49,0,0,50,1024,16,1478,Assault Rifle
+52,North America,95,M512,2025-04-24,Classic Ranked,38,7,3,827,1111,12,1547,SMG
+50,North America,60,M495,2025-04-26,Clash Squad,20,13,4,1303,1289,11,2450,Assault Rifle
+39,Asia,25,M384,2025-04-27,Classic Casual,27,2,0,329,1213,3,1449,Assault Rifle
+67,Brazil,78,M661,2025-04-28,Classic Ranked,35,5,1,750,1133,25,1579,Shotgun
+16,Brazil,15,M151,2025-04-28,Classic Ranked,31,2,0,50,1232,12,2178,Assault Rifle
+94,Middle East,62,M939,2025-04-29,Classic Casual,36,5,2,562,884,7,1451,Assault Rifle
+20,North America,35,M193,2025-04-30,Classic Casual,42,0,0,50,1162,13,1702,Assault Rifle
+54,Europe,77,M538,2025-04-30,Clash Squad,27,15,10,1588,1314,14,1679,Shotgun
+14,Brazil,39,M138,2025-05-01,Classic Casual,29,4,0,403,1101,4,1483,Assault Rifle
+35,Middle East,74,M349,2025-05-02,Clash Squad,10,2,0,261,1275,15,2041,Shotgun
+31,Middle East,24,M304,2025-05-02,Classic Casual,23,15,8,1560,1153,12,1620,Assault Rifle
+6,Brazil,59,M056,2025-05-03,Clash Squad,13,2,0,283,1242,35,1628,Assault Rifle
+4,Europe,72,M031,2025-05-03,Clash Squad,20,1,0,50,1285,17,1811,Assault Rifle
+75,Europe,78,M741,2025-05-03,Classic Casual,23,9,3,965,1168,13,1612,Shotgun
+36,Europe,54,M359,2025-05-08,Classic Ranked,32,12,1,1009,910,13,1487,Assault Rifle
+11,North America,59,M104,2025-05-10,Classic Casual,37,8,3,856,1271,27,2102,SMG
+58,Brazil,62,M578,2025-05-14,Clash Squad,20,8,2,548,1243,5,1857,Assault Rifle
+83,Europe,54,M822,2025-05-15,Clash Squad,45,3,0,225,1216,28,1983,SMG
+18,Europe,51,M177,2025-05-16,Classic Ranked,25,7,3,673,1075,7,984,Assault Rifle
+8,Middle East,98,M079,2025-05-16,Classic Casual,47,0,0,50,799,6,1017,SMG
+28,Brazil,70,M277,2025-05-18,Classic Casual,45,2,0,71,1138,27,1640,LMG
+60,Brazil,86,M595,2025-05-21,Classic Casual,4,15,9,1275,1296,34,1896,Assault Rifle
+18,Europe,51,M178,2025-05-22,Clash Squad,14,11,5,1198,1177,25,1738,Assault Rifle
+54,Europe,77,M533,2025-05-22,Classic Ranked,9,15,2,1315,1201,29,1821,Assault Rifle
+65,Brazil,14,M647,2025-05-25,Classic Ranked,44,0,0,67,1119,1,1480,LMG
+23,North America,98,M228,2025-05-25,Classic Ranked,6,8,4,1045,1257,15,1916,SMG
+8,Middle East,98,M075,2025-05-26,Classic Ranked,36,3,0,462,960,8,1188,SMG
+47,Brazil,38,M468,2025-05-26,Clash Squad,23,15,5,1436,1029,0,1697,Assault Rifle
+30,North America,60,M296,2025-05-26,Classic Casual,49,0,0,50,1238,33,1763,Assault Rifle
+49,Brazil,41,M490,2025-05-30,Classic Ranked,46,1,0,311,1165,19,1476,Assault Rifle
+33,North America,91,M329,2025-05-30,Classic Casual,43,1,0,50,1271,17,2226,Shotgun
+44,Brazil,78,M435,2025-06-01,Classic Casual,27,1,0,50,1160,18,1901,Assault Rifle
+29,North America,53,M289,2025-06-01,Classic Casual,18,12,3,1041,1112,3,1486,Sniper Rifle
+85,Asia,54,M850,2025-06-01,Classic Ranked,41,2,0,213,855,10,1002,SMG
+8,Middle East,98,M077,2025-06-02,Classic Ranked,21,4,2,429,1127,16,1626,SMG
+93,Middle East,55,M924,2025-06-03,Classic Ranked,38,9,2,919,1257,18,2199,SMG
+20,North America,35,M195,2025-06-03,Classic Ranked,20,15,4,1372,1286,16,1640,SMG
+26,Middle East,40,M256,2025-06-04,Classic Ranked,11,15,5,1292,1184,0,1401,Shotgun
+62,North America,69,M614,2025-06-06,Classic Ranked,4,15,2,1684,1292,4,1505,LMG
+20,North America,35,M200,2025-06-09,Classic Ranked,24,8,1,1065,1127,25,1549,Assault Rifle
+95,Asia,62,M945,2025-06-11,Classic Casual,28,5,1,398,1284,2,1938,Assault Rifle
+88,Asia,41,M878,2025-06-12,Clash Squad,13,13,1,1183,1298,20,1871,Assault Rifle
+24,Asia,83,M240,2025-06-13,Classic Casual,41,6,2,664,885,22,1274,Assault Rifle
+14,Brazil,39,M136,2025-06-14,Classic Casual,37,1,0,352,1157,17,2113,Shotgun
+10,Europe,78,M100,2025-06-15,Classic Ranked,48,0,0,50,913,19,1530,Pistol
+52,North America,95,M519,2025-06-16,Classic Casual,13,4,0,493,1204,16,1919,Assault Rifle
+48,Europe,86,M477,2025-06-17,Classic Casual,22,1,0,50,1171,6,1769,Assault Rifle
+38,Europe,85,M371,2025-06-18,Classic Casual,7,1,0,158,1254,31,1836,SMG
+39,Asia,25,M386,2025-06-18,Classic Ranked,26,10,2,1044,1063,11,1478,Sniper Rifle
+39,Asia,25,M388,2025-06-18,Classic Casual,19,14,2,1506,1195,26,1950,Shotgun
+52,North America,95,M514,2025-06-20,Classic Ranked,4,8,4,877,1283,1,1975,Sniper Rifle
+5,Europe,51,M044,2025-06-21,Classic Ranked,49,0,0,68,1220,20,2041,Assault Rifle
+74,Brazil,13,M738,2025-06-23,Clash Squad,38,0,0,50,913,21,1480,Assault Rifle
+78,North America,52,M779,2025-06-24,Classic Ranked,26,8,2,960,1043,5,1496,Pistol
+29,North America,53,M287,2025-06-27,Clash Squad,14,15,2,1475,1265,32,1591,Assault Rifle
+72,Europe,17,M715,2025-06-28,Classic Ranked,38,5,0,505,1099,25,1834,SMG
+53,North America,74,M525,2025-06-29,Clash Squad,3,15,0,1604,1294,14,1990,Sniper Rifle
+12,Middle East,98,M116,2025-06-30,Classic Ranked,3,15,9,1360,1318,22,2124,Assault Rifle
+22,Europe,64,M216,2025-07-01,Classic Casual,11,15,5,1387,1186,14,1978,SMG
+97,Europe,48,M961,2025-07-02,Classic Casual,5,15,1,1490,1255,30,1979,Sniper Rifle
+73,Europe,34,M724,2025-07-03,Clash Squad,13,5,2,500,1242,20,1945,SMG
+54,Europe,77,M532,2025-07-06,Classic Casual,11,2,0,304,1203,17,1850,Assault Rifle
+44,Brazil,78,M438,2025-07-07,Classic Ranked,16,6,1,375,1296,22,2132,SMG
+35,Middle East,74,M348,2025-07-07,Classic Casual,5,15,5,1238,1318,3,2176,Assault Rifle
+17,North America,23,M167,2025-07-08,Classic Casual,6,0,0,50,1285,36,1852,SMG
+49,Brazil,41,M483,2025-07-08,Classic Casual,24,7,0,678,1277,17,1872,SMG
+4,Europe,72,M040,2025-07-09,Clash Squad,29,6,3,804,1076,19,1282,LMG
+88,Asia,41,M874,2025-07-09,Classic Ranked,33,8,0,822,953,22,1467,SMG
+96,Middle East,78,M951,2025-07-09,Classic Ranked,43,1,0,55,1300,14,2201,Assault Rifle
+90,Middle East,66,M898,2025-07-09,Classic Ranked,19,15,2,1466,1254,24,1742,Sniper Rifle
+78,North America,52,M780,2025-07-10,Clash Squad,33,7,0,474,1193,30,1981,Assault Rifle
+57,North America,69,M567,2025-07-11,Classic Casual,2,12,3,834,1315,37,1856,Assault Rifle
+69,North America,26,M690,2025-07-13,Classic Casual,46,3,1,62,1210,2,2154,SMG
+29,North America,53,M286,2025-07-13,Classic Ranked,22,7,1,731,1228,33,2208,Pistol
+90,Middle East,66,M897,2025-07-14,Classic Ranked,17,15,10,1588,1232,28,2258,Assault Rifle
+3,Middle East,43,M024,2025-07-16,Classic Ranked,15,15,7,1888,1215,11,2203,Shotgun
+29,North America,53,M282,2025-07-17,Classic Casual,18,5,2,483,1187,14,1836,SMG
+25,Asia,21,M247,2025-07-17,Classic Ranked,24,12,4,1264,1307,22,1968,Assault Rifle
+74,Brazil,13,M737,2025-07-22,Clash Squad,7,8,0,1038,1296,27,1890,Pistol
+77,Asia,56,M765,2025-07-22,Classic Ranked,16,15,0,1529,1116,7,1717,SMG
+25,Asia,21,M248,2025-07-22,Clash Squad,28,4,0,208,1284,0,2453,Assault Rifle
+86,Asia,73,M857,2025-07-23,Clash Squad,13,6,1,465,1304,19,2304,SMG
+21,Brazil,55,M205,2025-07-23,Classic Ranked,48,1,0,355,1068,21,1517,Sniper Rifle
+63,Europe,24,M629,2025-07-24,Classic Ranked,43,2,0,50,1223,30,1865,Shotgun
+9,Middle East,61,M081,2025-07-24,Classic Casual,34,11,1,1171,1034,2,1613,Assault Rifle
+87,Asia,17,M866,2025-07-24,Classic Ranked,27,15,8,1369,1139,22,1642,Sniper Rifle
+64,Brazil,48,M635,2025-07-25,Classic Ranked,43,5,2,600,798,14,1579,Assault Rifle
+93,Middle East,55,M928,2025-07-25,Classic Ranked,3,15,9,1460,1295,6,1667,Pistol
+92,Asia,54,M916,2025-07-27,Classic Casual,13,15,3,1270,1207,13,1926,SMG
+82,Asia,69,M814,2025-07-27,Classic Ranked,18,15,3,1608,1200,24,1520,SMG
+65,Brazil,14,M645,2025-07-27,Classic Casual,19,6,0,390,1150,24,1702,Sniper Rifle
+74,Brazil,13,M740,2025-07-28,Classic Ranked,2,15,6,1506,1316,27,1545,Sniper Rifle
+72,Europe,17,M718,2025-08-01,Clash Squad,17,15,4,1518,1272,7,1911,SMG
+22,Europe,64,M218,2025-08-03,Classic Ranked,3,12,3,1196,1310,21,1983,SMG
+69,North America,26,M688,2025-08-04,Clash Squad,48,0,0,66,1217,6,1967,Pistol
+50,North America,60,M492,2025-08-04,Classic Casual,27,1,0,114,1315,15,1938,SMG
+20,North America,35,M199,2025-08-05,Clash Squad,34,2,1,50,970,7,1329,Assault Rifle
+59,North America,63,M583,2025-08-05,Classic Casual,24,3,1,264,1218,22,1673,Assault Rifle
+91,Middle East,35,M909,2025-08-06,Classic Casual,10,15,7,1476,1244,32,1766,SMG
+58,Brazil,62,M573,2025-08-08,Classic Ranked,36,2,0,205,1247,14,1927,Shotgun
+68,Brazil,88,M672,2025-08-09,Classic Ranked,4,15,6,1335,1311,1,2192,Assault Rifle
+95,Asia,62,M948,2025-08-09,Classic Ranked,15,15,8,1477,1277,21,1552,SMG
+22,Europe,64,M214,2025-08-11,Classic Casual,33,12,4,1298,1310,16,1995,Sniper Rifle
+65,Brazil,14,M646,2025-08-12,Clash Squad,34,2,0,50,1242,27,1751,Sniper Rifle
+96,Middle East,78,M956,2025-08-12,Classic Casual,16,8,3,1080,1172,28,1885,Assault Rifle
+83,Europe,54,M827,2025-08-14,Classic Ranked,41,0,0,256,1206,7,1740,SMG
+15,North America,26,M141,2025-08-14,Clash Squad,21,15,2,1300,1116,14,1738,Sniper Rifle
+89,North America,86,M888,2025-08-15,Classic Ranked,18,15,0,1327,1238,13,1729,Assault Rifle
+61,Brazil,95,M606,2025-08-15,Classic Ranked,37,10,1,853,886,20,1204,Assault Rifle
+81,Europe,47,M804,2025-08-15,Classic Ranked,30,2,0,353,931,16,1508,Shotgun
+12,Middle East,98,M113,2025-08-15,Classic Casual,10,14,4,1393,1260,17,1763,SMG
+29,North America,53,M281,2025-08-16,Classic Ranked,13,13,7,1273,1317,2,1939,SMG
+4,Europe,72,M032,2025-08-19,Classic Casual,15,15,1,1511,1227,0,1920,Sniper Rifle
+92,Asia,54,M913,2025-08-21,Classic Casual,13,8,4,821,1316,4,2168,Assault Rifle
+66,North America,12,M660,2025-08-24,Clash Squad,43,2,0,50,1314,5,1803,SMG
+27,Middle East,26,M266,2025-08-25,Classic Ranked,19,13,8,1338,1247,35,1616,Shotgun
+64,Brazil,48,M631,2025-08-26,Classic Casual,22,3,0,177,1129,23,2136,Pistol
+16,Brazil,15,M155,2025-08-27,Classic Casual,44,0,0,80,767,9,1116,Assault Rifle
+27,Middle East,26,M262,2025-08-28,Classic Ranked,31,3,1,278,1235,30,1935,Assault Rifle
+6,Brazil,59,M052,2025-08-29,Classic Casual,35,6,1,641,1218,20,1729,Shotgun
+27,Middle East,26,M268,2025-08-29,Classic Ranked,16,5,1,272,1306,22,1927,Assault Rifle
+97,Europe,48,M964,2025-08-30,Clash Squad,4,15,3,1518,1312,3,2034,SMG
+97,Europe,48,M966,2025-08-30,Classic Ranked,23,14,7,1204,1144,23,1853,Assault Rifle
+96,Middle East,78,M958,2025-09-01,Clash Squad,27,12,6,1437,1284,11,1523,Shotgun
+84,Europe,33,M835,2025-09-02,Classic Ranked,32,11,4,1283,985,18,1140,Shotgun
+17,North America,23,M170,2025-09-04,Classic Ranked,24,15,0,1203,1006,23,1360,Sniper Rifle
+79,North America,90,M781,2025-09-07,Classic Casual,19,15,9,1205,1153,8,1858,Pistol
+85,Asia,54,M844,2025-09-07,Classic Ranked,24,15,7,1514,1279,17,1958,SMG
+3,Middle East,43,M023,2025-09-07,Clash Squad,26,12,0,1393,1013,10,1824,SMG
+88,Asia,41,M873,2025-09-08,Classic Casual,35,1,0,82,1002,16,1441,SMG
+63,Europe,24,M624,2025-09-09,Classic Ranked,24,6,2,631,1104,27,1963,Sniper Rifle
+87,Asia,17,M869,2025-09-09,Clash Squad,33,1,0,223,987,23,1609,Assault Rifle
+38,Europe,85,M375,2025-09-10,Classic Ranked,4,15,4,1359,1310,9,2073,Sniper Rifle
+37,Middle East,94,M364,2025-09-10,Classic Casual,47,1,0,364,797,21,1323,LMG
+96,Middle East,78,M957,2025-09-10,Classic Ranked,42,0,0,50,1147,6,1800,Assault Rifle
+61,Brazil,95,M607,2025-09-11,Clash Squad,44,3,0,92,1046,1,1348,LMG
+87,Asia,17,M867,2025-09-12,Classic Ranked,5,15,8,1468,1311,16,2188,SMG
+95,Asia,62,M950,2025-09-14,Clash Squad,25,9,1,828,1173,19,1939,Assault Rifle
+69,North America,26,M686,2025-09-14,Classic Casual,3,11,5,752,1316,37,2250,Assault Rifle
+35,Middle East,74,M343,2025-09-16,Classic Ranked,5,15,6,1417,1285,27,2048,Shotgun
+86,Asia,73,M855,2025-09-16,Classic Casual,1,12,1,1029,1313,3,1680,Shotgun
+67,Brazil,78,M669,2025-09-16,Classic Casual,8,15,2,1619,1275,0,1727,Assault Rifle
+8,Middle East,98,M076,2025-09-18,Classic Ranked,36,0,0,50,1197,20,2053,Sniper Rifle
+7,Middle East,38,M069,2025-09-19,Clash Squad,23,11,5,873,1101,30,1596,Pistol
+56,Asia,50,M553,2025-09-19,Classic Ranked,11,12,1,1244,1215,32,1869,Assault Rifle
+2,Europe,33,M020,2025-09-19,Classic Casual,37,7,3,617,1289,31,2095,SMG
+61,Brazil,95,M608,2025-09-19,Classic Ranked,29,1,0,50,983,17,1620,Sniper Rifle
+86,Asia,73,M858,2025-09-21,Classic Ranked,20,11,0,1259,1143,0,1847,SMG
+87,Asia,17,M861,2025-09-21,Classic Casual,5,15,8,1580,1310,0,2247,SMG
+32,North America,60,M319,2025-09-23,Classic Ranked,15,13,4,1463,1137,1,2054,LMG
+11,North America,59,M107,2025-09-23,Clash Squad,34,8,0,719,1164,25,2016,SMG
+58,Brazil,62,M572,2025-09-23,Classic Casual,28,13,3,1260,960,26,1337,Shotgun
+77,Asia,56,M768,2025-09-24,Classic Ranked,11,1,0,50,1236,29,1658,Assault Rifle
+66,North America,12,M655,2025-09-29,Classic Casual,29,13,7,1277,985,5,1856,SMG
+7,Middle East,38,M066,2025-09-29,Classic Casual,35,5,3,528,1109,32,1771,Sniper Rifle
+8,Middle East,98,M072,2025-09-30,Classic Ranked,9,15,3,1581,1210,15,1908,Assault Rifle
+62,North America,69,M611,2025-09-30,Clash Squad,8,2,0,154,1235,12,1679,Shotgun
+56,Asia,50,M556,2025-10-03,Classic Ranked,3,15,4,1772,1299,7,1914,Assault Rifle
+71,Asia,86,M707,2025-10-03,Classic Ranked,18,7,0,779,1175,15,1951,Shotgun
+62,North America,69,M613,2025-10-04,Classic Ranked,16,11,6,1286,1235,12,1702,Assault Rifle
+12,Middle East,98,M111,2025-10-05,Classic Ranked,12,0,0,50,1313,38,1987,LMG
+18,Europe,51,M171,2025-10-05,Classic Ranked,43,5,0,414,1099,10,2072,Assault Rifle
+62,North America,69,M616,2025-10-05,Classic Ranked,22,15,8,1230,1211,1,1595,Assault Rifle
+69,North America,26,M683,2025-10-06,Classic Ranked,47,1,0,50,1175,34,1586,Assault Rifle
+12,Middle East,98,M114,2025-10-08,Classic Ranked,29,15,3,1517,1281,1,2248,Assault Rifle
+10,Europe,78,M093,2025-10-09,Classic Ranked,13,11,0,941,1280,19,1525,Pistol
+62,North America,69,M618,2025-10-10,Clash Squad,29,0,0,50,1283,36,1848,Shotgun
+30,North America,60,M298,2025-10-12,Classic Ranked,42,2,1,50,1028,22,1536,SMG
+13,Europe,75,M129,2025-10-12,Classic Casual,31,5,0,885,1061,29,1393,Assault Rifle
+37,Middle East,94,M365,2025-10-16,Classic Casual,6,5,2,655,1271,33,1749,Sniper Rifle
+1,North America,61,M002,2025-10-16,Classic Casual,17,6,3,663,1244,24,1800,Assault Rifle
+79,North America,90,M785,2025-10-16,Classic Ranked,26,11,5,1175,1139,7,2011,LMG
+17,North America,23,M163,2025-10-17,Classic Ranked,10,7,3,621,1249,19,1815,Sniper Rifle
+58,Brazil,62,M571,2025-10-17,Classic Ranked,18,11,1,912,1253,20,1769,Sniper Rifle
+16,Brazil,15,M156,2025-10-18,Classic Casual,43,0,0,50,905,26,1500,LMG
+74,Brazil,13,M731,2025-10-19,Clash Squad,29,9,4,935,1306,10,1507,LMG
+25,Asia,21,M241,2025-10-21,Classic Casual,35,4,1,293,1095,1,1730,Pistol
+63,Europe,24,M626,2025-10-21,Classic Ranked,47,0,0,50,951,14,1307,Assault Rifle
+44,Brazil,78,M437,2025-10-23,Classic Ranked,24,15,3,1415,1124,26,1485,Assault Rifle
+40,Brazil,53,M396,2025-10-25,Classic Casual,37,6,0,803,878,5,1584,Assault Rifle
+30,North America,60,M297,2025-10-25,Classic Casual,15,15,0,1445,1203,13,2021,Assault Rifle
+44,Brazil,78,M436,2025-10-27,Classic Ranked,22,2,1,207,1090,26,1046,Shotgun
+70,North America,30,M697,2025-10-28,Classic Ranked,5,3,1,373,1301,1,1963,LMG
+28,Brazil,70,M271,2025-10-28,Classic Ranked,18,8,5,614,1097,19,1599,Assault Rifle
+22,Europe,64,M213,2025-10-29,Classic Casual,32,13,0,1294,918,20,1398,Assault Rifle
+27,Middle East,26,M263,2025-11-01,Classic Ranked,14,15,2,1520,1250,31,1682,SMG
+45,Brazil,90,M443,2025-11-04,Classic Ranked,28,10,4,1010,1105,2,1639,Pistol
+57,North America,69,M565,2025-11-04,Classic Ranked,1,7,2,732,1306,19,1747,Shotgun
+14,Brazil,39,M131,2025-11-05,Classic Ranked,4,0,0,91,1269,29,1920,Assault Rifle
+85,Asia,54,M841,2025-11-05,Classic Ranked,11,7,4,739,1239,6,2265,Sniper Rifle
+82,Asia,69,M812,2025-11-06,Clash Squad,10,12,3,1289,1312,26,1993,Assault Rifle
+77,Asia,56,M767,2025-11-06,Classic Casual,6,15,8,1571,1282,20,1920,Assault Rifle
+83,Europe,54,M828,2025-11-06,Classic Ranked,45,2,1,84,1027,17,1720,Assault Rifle
+19,Asia,47,M184,2025-11-08,Classic Casual,9,15,5,1407,1286,18,2229,Sniper Rifle
+68,Brazil,88,M679,2025-11-08,Classic Ranked,42,0,0,100,1088,22,1567,Assault Rifle
+94,Middle East,62,M936,2025-11-09,Clash Squad,1,7,4,992,1312,7,1735,Assault Rifle
+32,North America,60,M318,2025-11-12,Classic Casual,23,15,8,1603,1077,9,2214,Assault Rifle
+55,Middle East,66,M550,2025-11-12,Classic Ranked,3,15,1,1461,1310,11,1998,Assault Rifle
+20,North America,35,M198,2025-11-14,Classic Ranked,37,0,0,50,1205,34,1965,SMG
+42,Asia,56,M418,2025-11-15,Classic Ranked,15,9,3,684,1191,30,1747,LMG
+50,North America,60,M497,2025-11-15,Classic Ranked,1,5,0,234,1315,17,1574,Shotgun
+62,North America,69,M620,2025-11-18,Classic Ranked,48,0,0,50,1262,35,2173,LMG
+100,Asia,66,M994,2025-11-20,Classic Ranked,35,0,0,50,1045,2,1711,SMG
+2,Europe,33,M013,2025-11-26,Classic Ranked,37,1,0,287,1133,10,2110,Sniper Rifle
+21,Brazil,55,M202,2025-11-28,Classic Ranked,18,3,1,88,1231,9,1863,Assault Rifle
+4,Europe,72,M037,2025-11-28,Classic Ranked,36,10,6,1242,1120,19,1708,SMG
+82,Asia,69,M817,2025-11-28,Classic Ranked,40,0,0,50,1254,1,1816,SMG
+45,Brazil,90,M447,2025-11-28,Classic Casual,37,8,1,1056,1038,27,1733,Shotgun
+89,North America,86,M885,2025-11-28,Classic Ranked,5,15,5,1780,1281,22,1980,Sniper Rifle
+56,Asia,50,M560,2025-11-28,Classic Casual,49,0,0,50,1232,1,1506,Assault Rifle
+98,Brazil,37,M974,2025-11-29,Classic Ranked,48,0,0,50,922,10,1651,SMG
+48,Europe,86,M480,2025-11-29,Classic Casual,25,12,6,1165,996,20,1445,LMG
+97,Europe,48,M968,2025-11-29,Classic Ranked,16,6,0,353,1120,1,1693,Shotgun
+55,Middle East,66,M543,2025-12-01,Classic Ranked,25,15,1,1256,1031,28,1625,Shotgun
+21,Brazil,55,M204,2025-12-01,Classic Casual,29,1,0,116,1295,21,1707,Assault Rifle
+15,North America,26,M143,2025-12-02,Classic Casual,29,8,5,695,1001,11,1743,Assault Rifle
+83,Europe,54,M825,2025-12-03,Classic Ranked,16,15,6,1527,1271,9,1893,SMG
+41,North America,44,M405,2025-12-05,Classic Ranked,43,1,0,80,785,14,801,LMG
+1,North America,61,M010,2025-12-05,Classic Ranked,16,4,0,289,1184,13,1598,LMG
+94,Middle East,62,M933,2025-12-06,Classic Ranked,5,15,3,1644,1319,27,1831,Assault Rifle
+11,North America,59,M110,2025-12-06,Classic Casual,42,5,1,364,1171,11,2188,Assault Rifle
+1,North America,61,M006,2025-12-08,Classic Ranked,2,15,7,1277,1304,34,2064,SMG
+66,North America,12,M659,2025-12-08,Classic Ranked,11,13,3,1273,1196,18,2003,Assault Rifle
+71,Asia,86,M706,2025-12-10,Clash Squad,40,7,2,821,1078,0,1618,Shotgun
+40,Brazil,53,M395,2025-12-10,Classic Casual,9,15,6,1075,1305,29,1922,Assault Rifle
+8,Middle East,98,M071,2025-12-12,Classic Casual,7,15,1,1470,1311,28,1828,Shotgun
+74,Brazil,13,M739,2025-12-12,Clash Squad,34,8,2,680,894,12,1713,Assault Rifle
+34,Asia,58,M340,2025-12-13,Classic Ranked,9,5,0,89,1307,20,2086,Sniper Rifle
+71,Asia,86,M703,2025-12-13,Classic Ranked,16,12,5,1220,1258,10,1621,Shotgun
+7,Middle East,38,M065,2025-12-13,Classic Ranked,45,1,0,50,1195,5,1750,Shotgun
+42,Asia,56,M412,2025-12-15,Classic Ranked,28,4,1,299,1147,26,1774,Assault Rifle
+9,Middle East,61,M089,2025-12-17,Classic Casual,12,13,6,1223,1241,10,1417,SMG
+24,Asia,83,M236,2025-12-17,Classic Ranked,14,13,5,1305,1193,6,1945,Shotgun
+10,Europe,78,M094,2025-12-17,Classic Casual,46,1,0,164,1073,12,1667,Assault Rifle
+92,Asia,54,M920,2025-12-21,Classic Ranked,33,0,0,50,1115,32,1709,Assault Rifle
+67,Brazil,78,M666,2025-12-22,Classic Ranked,25,12,4,1260,1205,12,1903,Shotgun
+30,North America,60,M300,2025-12-24,Classic Casual,38,9,2,970,1093,4,1972,Assault Rifle
+20,North America,35,M196,2025-12-28,Classic Ranked,45,3,0,218,765,13,1336,Assault Rifle
+11,North America,59,M109,2025-12-28,Classic Casual,3,15,9,1255,1281,5,1913,Assault Rifle
+23,North America,98,M226,2025-12-29,Clash Squad,2,5,0,424,1309,23,1804,Sniper Rifle
